@@ -22,19 +22,21 @@ export function HomePage() {
         <p className="eyebrow">Lộ trình K3</p>
         <h1>TOEIC từ 0 đến 350</h1>
         <p className="lede">
-          Mỗi tuần 2 buổi học, mỗi buổi có BTVN riêng. Học 2 giờ/ngày: lý thuyết → quiz BTVN →
-          ôn lỗi sai.
+          BTVN trên lớp + học thêm: từ vựng, luyện mở rộng, Part 5. Mỗi tuần 2 buổi · 2 giờ/ngày.
         </p>
         <div className="hero-panel__actions">
-          <Link className="btn btn--primary" to={`/week/${week.id}`}>
-            Xem tuần 1 (2 buổi)
+          <Link className="btn btn--primary" to="/learn">
+            Học thêm
+          </Link>
+          <Link className="btn btn--ghost" to="/vocab">
+            Từ vựng
           </Link>
           {readyLesson && (
             <Link
               className="btn btn--ghost"
               to={`/week/${week.id}/lesson/${readyLesson.id}`}
             >
-              Vào {readyLesson.title}
+              BTVN {readyLesson.title}
             </Link>
           )}
         </div>
@@ -100,16 +102,19 @@ export function HomePage() {
           <h2>Mở rộng</h2>
           <ul className="link-list">
             <li>
-              <Link to="/part5">Bank Part 5 (10 câu)</Link>
+              <Link to="/vocab">Flashcard từ mới</Link>
+            </li>
+            <li>
+              <Link to="/practice">Luyện ngoài BTVN</Link>
+            </li>
+            <li>
+              <Link to="/part5">Bank Part 5</Link>
             </li>
             <li>
               <Link to="/mock">Mini mock có timer</Link>
             </li>
             <li>
               <Link to="/wrong">Nhật ký lỗi sai</Link>
-            </li>
-            <li>
-              <Link to="/progress">Xem tiến độ</Link>
             </li>
           </ul>
         </div>

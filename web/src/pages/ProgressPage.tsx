@@ -2,6 +2,8 @@ import { useMemo, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { WEEKS } from '../data/weeks';
 import { WEEKLY_ROUTINE, WEEK1_CHECKLIST } from '../data/routine';
+import { VOCAB_BANK } from '../data/vocab';
+import { EXTRA_DRILLS } from '../data/extra-drills';
 import { loadProgress } from '../lib/progress';
 
 export function ProgressPage() {
@@ -15,11 +17,15 @@ export function ProgressPage() {
   }, [progress]);
 
   const checklistDone = WEEK1_CHECKLIST.filter((c) => progress.checklist[c.id]).length;
+  const vocabKnown = VOCAB_BANK.filter((v) => progress.vocab[v.id] === 'known').length;
+  const extraDone = EXTRA_DRILLS.filter((d) =>
+    progress.attempts.some((a) => a.weekId === 'extra' && a.lessonId === d.id),
+  ).length;
 
   return (
     <div className="page">
       <h1>Tiến độ học</h1>
-      <p className="lede">Theo dõi BTVN theo từng buổi, lịch 2 giờ/ngày và checklist tuần.</p>
+      <p className="lede">BTVN, từ vựng, luyện mở rộng, lịch ngày và checklist tuần.</p>
 
       <section className="stats">
         <div className="stat">
@@ -29,18 +35,22 @@ export function ProgressPage() {
           </p>
         </div>
         <div className="stat">
+          <p className="stat__label">Từ đã thuộc</p>
+          <p className="stat__value">
+            {vocabKnown}/{VOCAB_BANK.length}
+          </p>
+        </div>
+        <div className="stat">
+          <p className="stat__label">Bộ luyện thêm</p>
+          <p className="stat__value">
+            {extraDone}/{EXTRA_DRILLS.length}
+          </p>
+        </div>
+        <div className="stat">
           <p className="stat__label">Checklist tuần 1</p>
           <p className="stat__value">
             {checklistDone}/{WEEK1_CHECKLIST.length}
           </p>
-        </div>
-        <div className="stat">
-          <p className="stat__label">Câu sai đang lưu</p>
-          <p className="stat__value">{progress.wrongAnswers.length}</p>
-        </div>
-        <div className="stat">
-          <p className="stat__label">Lượt Part 5 / mock</p>
-          <p className="stat__value">{progress.part5Attempts.length}</p>
         </div>
       </section>
 

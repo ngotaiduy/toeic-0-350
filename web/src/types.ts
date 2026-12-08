@@ -97,9 +97,12 @@ export interface QuizAttempt {
   completedAt: string;
 }
 
+export type VocabStatus = 'new' | 'learning' | 'known';
+
 export interface ProgressState {
   attempts: QuizAttempt[];
   wrongAnswers: WrongAnswerRecord[];
   checklist: Record<string, boolean>;
   part5Attempts: QuizAttempt[];
+  vocab: Record<string, VocabStatus>;
 }

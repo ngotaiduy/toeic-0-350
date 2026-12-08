@@ -8,6 +8,10 @@ import { ProgressPage } from './pages/ProgressPage';
 import { WrongAnswersPage } from './pages/WrongAnswersPage';
 import { Part5Page } from './pages/Part5Page';
 import { MockPage } from './pages/MockPage';
+import { LearnPage } from './pages/LearnPage';
+import { VocabPage } from './pages/VocabPage';
+import { PracticePage } from './pages/PracticePage';
+import { PracticeDrillPage } from './pages/PracticeDrillPage';
 
 export default function App() {
   return (
@@ -15,6 +19,10 @@ export default function App() {
       <Routes>
         <Route element={<Layout />}>
           <Route index element={<HomePage />} />
+          <Route path="learn" element={<LearnPage />} />
+          <Route path="vocab" element={<VocabPage />} />
+          <Route path="practice" element={<PracticePage />} />
+          <Route path="practice/:drillId" element={<PracticeDrillPage />} />
           <Route path="week/:weekId" element={<WeekPage />} />
           <Route path="week/:weekId/lesson/:lessonId" element={<LessonPage />} />
           <Route

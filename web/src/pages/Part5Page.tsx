@@ -7,13 +7,13 @@ export function Part5Page() {
       <p className="eyebrow">Giai đoạn B</p>
       <h1>Part 5 — Noun & word form</h1>
       <p className="lede">
-        10 câu mở rộng cùng chủ đề buổi 1. Luyện trước khi làm mini mock có timer.
+        15 câu mở rộng (nouns + marketing). Luyện trước khi làm mini mock có timer.
       </p>
       <QuizPlayer
         weekId="part5"
         lessonId="bank"
         exerciseId="part5-bank"
-        title="Part 5 practice (10 câu)"
+        title="Part 5 practice (15 câu)"
         questions={PART5_BANK}
         mode="part5"
       />

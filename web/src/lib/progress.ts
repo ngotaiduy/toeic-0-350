@@ -1,4 +1,4 @@
-import type { ProgressState, QuizAttempt, WrongAnswerRecord } from '../types';
+import type { ProgressState, QuizAttempt, VocabStatus, WrongAnswerRecord } from '../types';
 
 const STORAGE_KEY = 'toeic-progress-v1';
 
@@ -7,6 +7,7 @@ const emptyState = (): ProgressState => ({
   wrongAnswers: [],
   checklist: {},
   part5Attempts: [],
+  vocab: {},
 });
 
 function normalizeAttempt(raw: QuizAttempt): QuizAttempt {
@@ -26,6 +27,7 @@ export function loadProgress(): ProgressState {
       wrongAnswers: parsed.wrongAnswers ?? [],
       checklist: parsed.checklist ?? {},
       part5Attempts: (parsed.part5Attempts ?? []).map(normalizeAttempt),
+      vocab: parsed.vocab ?? {},
     };
   } catch {
     return emptyState();
@@ -86,6 +88,13 @@ export function clearWrongAnswers(): ProgressState {
 export function toggleChecklist(itemId: string): ProgressState {
   const state = loadProgress();
   state.checklist = { ...state.checklist, [itemId]: !state.checklist[itemId] };
+  saveProgress(state);
+  return state;
+}
+
+export function setVocabStatus(wordId: string, status: VocabStatus): ProgressState {
+  const state = loadProgress();
+  state.vocab = { ...state.vocab, [wordId]: status };
   saveProgress(state);
   return state;
 }

@@ -2,6 +2,9 @@ import { NavLink, Outlet } from 'react-router-dom';
 
 const links = [
   { to: '/', label: 'Trang chủ', end: true },
+  { to: '/learn', label: 'Học thêm' },
+  { to: '/vocab', label: 'Từ vựng' },
+  { to: '/practice', label: 'Luyện thêm' },
   { to: '/week/week-01', label: 'Tuần 1' },
   { to: '/progress', label: 'Tiến độ' },
   { to: '/wrong', label: 'Lỗi sai' },
@@ -36,7 +39,7 @@ export function Layout() {
         <Outlet />
       </main>
       <footer className="site-footer">
-        Mỗi tuần 2 buổi · Sau mỗi buổi gửi BTVN Google Doc · Học 2 giờ/ngày
+        BTVN trên lớp + từ vựng/luyện mở rộng · 2 buổi/tuần · 2 giờ/ngày
       </footer>
     </div>
   );

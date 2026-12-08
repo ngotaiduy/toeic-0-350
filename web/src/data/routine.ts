@@ -7,8 +7,8 @@ export const WEEKLY_ROUTINE: DayRoutine[] = [
     items: [
       { id: 'mon-class1', label: 'Ôn lại buổi học 1 (ghi chú / slide)', minutes: 40 },
       { id: 'mon-btvn1-theory', label: 'Đọc lý thuyết BTVN buổi 1 trên web', minutes: 30 },
-      { id: 'mon-btvn1-ex1', label: 'Làm BTVN buổi 1 · Exercise 1', minutes: 40 },
-      { id: 'mon-errors', label: 'Ôn lỗi sai', minutes: 10 },
+      { id: 'mon-btvn1-ex1', label: 'Làm BTVN buổi 1 · Exercise 1', minutes: 30 },
+      { id: 'mon-vocab', label: 'Flashcard 10 từ mới', minutes: 20 },
     ],
   },
   {
@@ -16,7 +16,7 @@ export const WEEKLY_ROUTINE: DayRoutine[] = [
     items: [
       { id: 'tue-btvn1-ex2', label: 'BTVN buổi 1 · Exercise 2–3', minutes: 50 },
       { id: 'tue-btvn1-ex4', label: 'BTVN buổi 1 · Exercise 4', minutes: 40 },
-      { id: 'tue-review', label: 'Viết lại câu sai buổi 1', minutes: 20 },
+      { id: 'tue-extra', label: 'Luyện mở rộng: C/U hoặc word form', minutes: 20 },
       { id: 'tue-errors', label: 'Ôn lỗi sai', minutes: 10 },
     ],
   },
@@ -71,6 +71,8 @@ export const WEEK1_CHECKLIST = [
   { id: 'c-buoi1-done', label: 'Hoàn thành BTVN buổi 1 trên web ≥ 80%' },
   { id: 'c-cu', label: 'Phân biệt C vs U với danh từ buổi 1' },
   { id: 'c-word', label: 'Chọn đúng noun/verb theo vị trí trống' },
+  { id: 'c-vocab20', label: 'Flashcard: đánh dấu ≥ 20 từ (Đang học/Đã thuộc)' },
+  { id: 'c-extra1', label: 'Xong ≥ 2 bộ luyện mở rộng' },
   { id: 'c-buoi2-send', label: 'Gửi link BTVN buổi 2 sau giờ học' },
   { id: 'c-buoi2-done', label: 'Hoàn thành BTVN buổi 2 trên web ≥ 80%' },
   { id: 'c-week-review', label: 'Ôn lại lỗi sai của cả 2 buổi trong tuần' },
