@@ -1,0 +1,349 @@
+{
+  "id": "week-01",
+  "number": 1,
+  "title": "Tuần 1",
+  "summary": "Mỗi tuần 2 buổi học; sau mỗi buổi có BTVN riêng.",
+  "lessons": [
+    {
+      "id": "buoi-1",
+      "number": 1,
+      "title": "Buổi 1: Nouns",
+      "topic": "TOEIC – Marketing & Advertising",
+      "status": "ready",
+      "goals": [
+        "Phân biệt danh từ đếm được (Countable) và không đếm được (Uncountable)",
+        "Chọn đúng dạng từ: noun vs verb trong câu TOEIC",
+        "Viết đúng số nhiều (regular + irregular)",
+        "Chọn danh từ đúng theo ngữ cảnh Part 5"
+      ],
+      "theory": [
+        {
+          "title": "Countable vs Uncountable",
+          "points": [
+            "Countable (C): đếm được → a/an, số nhiều (-s/-es). Ví dụ: book, meeting, chair, document, employee.",
+            "Uncountable (U): không đếm được → không dùng a/an, không thêm -s. Ví dụ: information, furniture, traffic, water, advice.",
+            "Sai phổ biến trong TOEIC: informations, furnitures, advices, equipments → phải dùng dạng không -s.",
+            "Muốn đếm uncountable: dùng đơn vị (a piece of advice, an item of furniture)."
+          ]
+        },
+        {
+          "title": "Word forms (dạng từ)",
+          "points": [
+            "Sau the / a / an / tính từ sở hữu thường cần DANH TỪ: a good solution, good organization.",
+            "Sau will / to / wants to thường cần ĐỘNG TỪ: will approve, to develop, wants to improve.",
+            "Tip nhanh: nhìn vị trí trống — trước là mạo từ/tính từ → noun; trước là will/to → verb."
+          ]
+        },
+        {
+          "title": "Số nhiều thường gặp",
+          "points": [
+            "Quy tắc thường: book → books; thêm -es sau s/x/z/ch/sh: quiz → quizzes.",
+            "y → ies nếu trước y là phụ âm: country → countries.",
+            "Bất quy tắc: child → children, woman → women, man → men."
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex1",
+          "title": "Exercise 1. Countable or Uncountable?",
+          "instruction": "Phân loại danh từ: C (Countable) hoặc U (Uncountable).",
+          "questions": [
+            {
+              "id": "w1-e1-1",
+              "type": "cu",
+              "noun": "Book",
+              "prompt": "Book → C hay U?",
+              "answer": "C",
+              "explanation": "Book là danh từ đếm được: a book, two books."
+            },
+            {
+              "id": "w1-e1-2",
+              "type": "cu",
+              "noun": "Information",
+              "prompt": "Information → C hay U?",
+              "answer": "U",
+              "explanation": "Information không đếm được. Không nói informations; dùng some information / a piece of information."
+            },
+            {
+              "id": "w1-e1-3",
+              "type": "cu",
+              "noun": "Furniture",
+              "prompt": "Furniture → C hay U?",
+              "answer": "U",
+              "explanation": "Furniture là uncountable. Không nói furnitures; dùng a piece of furniture / some furniture."
+            },
+            {
+              "id": "w1-e1-4",
+              "type": "cu",
+              "noun": "Meeting",
+              "prompt": "Meeting → C hay U?",
+              "answer": "C",
+              "explanation": "Meeting đếm được: a meeting, three meetings."
+            },
+            {
+              "id": "w1-e1-5",
+              "type": "cu",
+              "noun": "Traffic",
+              "prompt": "Traffic → C hay U?",
+              "answer": "U",
+              "explanation": "Traffic không đếm được: heavy traffic (không nói a traffic / traffics)."
+            },
+            {
+              "id": "w1-e1-6",
+              "type": "cu",
+              "noun": "Water",
+              "prompt": "Water → C hay U?",
+              "answer": "U",
+              "explanation": "Water thường là uncountable. Đếm bằng đơn vị: a glass of water, two bottles of water."
+            },
+            {
+              "id": "w1-e1-7",
+              "type": "cu",
+              "noun": "Chair",
+              "prompt": "Chair → C hay U?",
+              "answer": "C",
+              "explanation": "Chair đếm được: a chair, four chairs."
+            },
+            {
+              "id": "w1-e1-8",
+              "type": "cu",
+              "noun": "Document",
+              "prompt": "Document → C hay U?",
+              "answer": "C",
+              "explanation": "Document đếm được: a document, many documents."
+            },
+            {
+              "id": "w1-e1-9",
+              "type": "cu",
+              "noun": "Employee",
+              "prompt": "Employee → C hay U?",
+              "answer": "C",
+              "explanation": "Employee đếm được: an employee, 50 employees."
+            },
+            {
+              "id": "w1-e1-10",
+              "type": "cu",
+              "noun": "Advice",
+              "prompt": "Advice → C hay U?",
+              "answer": "U",
+              "explanation": "Advice không đếm được. Không nói advices; dùng some advice / a piece of advice."
+            }
+          ]
+        },
+        {
+          "id": "ex2",
+          "title": "Exercise 2. Choose the Correct Word Form",
+          "instruction": "Chọn dạng từ đúng trong ngoặc để hoàn thành câu.",
+          "questions": [
+            {
+              "id": "w1-e2-1",
+              "type": "wordForm",
+              "prompt": "Chọn dạng từ đúng",
+              "sentence": "The manager will _____ the proposal tomorrow.",
+              "options": [
+                "approval",
+                "approve"
+              ],
+              "answer": "approve",
+              "explanation": "Sau will cần động từ nguyên mẫu → approve. Approval là danh từ."
+            },
+            {
+              "id": "w1-e2-2",
+              "type": "wordForm",
+              "prompt": "Chọn dạng từ đúng",
+              "sentence": "The company plans to _____ a new product.",
+              "options": [
+                "development",
+                "develop"
+              ],
+              "answer": "develop",
+              "explanation": "Sau to (trong plans to) cần động từ → develop. Development là danh từ."
+            },
+            {
+              "id": "w1-e2-3",
+              "type": "wordForm",
+              "prompt": "Chọn dạng từ đúng",
+              "sentence": "The manager found a good _____ to the problem.",
+              "options": [
+                "solution",
+                "solve"
+              ],
+              "answer": "solution",
+              "explanation": "Sau a good cần danh từ → solution. Solve là động từ."
+            },
+            {
+              "id": "w1-e2-4",
+              "type": "wordForm",
+              "prompt": "Chọn dạng từ đúng",
+              "sentence": "The company wants to _____ its customer service.",
+              "options": [
+                "improvement",
+                "improve"
+              ],
+              "answer": "improve",
+              "explanation": "Sau wants to cần động từ → improve. Improvement là danh từ."
+            },
+            {
+              "id": "w1-e2-5",
+              "type": "wordForm",
+              "prompt": "Chọn dạng từ đúng",
+              "sentence": "Good _____ is essential for a successful meeting.",
+              "options": [
+                "organize",
+                "organization"
+              ],
+              "answer": "organization",
+              "explanation": "Chủ ngữ cần danh từ → organization. Organize là động từ."
+            }
+          ]
+        },
+        {
+          "id": "ex3",
+          "title": "Exercise 3. Write the Plural Forms",
+          "instruction": "Viết dạng số nhiều của các danh từ sau.",
+          "questions": [
+            {
+              "id": "w1-e3-1",
+              "type": "plural",
+              "prompt": "Viết số nhiều",
+              "singular": "Book",
+              "answer": "books",
+              "explanation": "Quy tắc thường: thêm -s → books."
+            },
+            {
+              "id": "w1-e3-2",
+              "type": "plural",
+              "prompt": "Viết số nhiều",
+              "singular": "Child",
+              "answer": "children",
+              "explanation": "Bất quy tắc: child → children (không phải childs)."
+            },
+            {
+              "id": "w1-e3-3",
+              "type": "plural",
+              "prompt": "Viết số nhiều",
+              "singular": "Woman",
+              "answer": "women",
+              "explanation": "Bất quy tắc: woman → women (đổi a → e)."
+            },
+            {
+              "id": "w1-e3-4",
+              "type": "plural",
+              "prompt": "Viết số nhiều",
+              "singular": "Country",
+              "answer": "countries",
+              "explanation": "Phụ âm + y → đổi y thành ies: country → countries."
+            },
+            {
+              "id": "w1-e3-5",
+              "type": "plural",
+              "prompt": "Viết số nhiều",
+              "singular": "Quiz",
+              "answer": "quizzes",
+              "explanation": "Tận cùng z thường nhân đôi z rồi thêm -es: quiz → quizzes."
+            }
+          ]
+        },
+        {
+          "id": "ex4",
+          "title": "Exercise 4. Choose the Correct Answer",
+          "instruction": "Chọn đáp án (danh từ) đúng để hoàn thành câu.",
+          "questions": [
+            {
+              "id": "w1-e4-1",
+              "type": "mcq",
+              "prompt": "Chọn đáp án đúng",
+              "sentence": "The company is looking for an experienced _____.",
+              "options": [
+                "manage",
+                "manager",
+                "management",
+                "managing"
+              ],
+              "answer": "manager",
+              "explanation": "Cần danh từ chỉ người sau an experienced → manager. Manage = động từ; management = sự quản lý; managing = V-ing."
+            },
+            {
+              "id": "w1-e4-2",
+              "type": "mcq",
+              "prompt": "Chọn đáp án đúng",
+              "sentence": "We need more _____ about the new product.",
+              "options": [
+                "informations",
+                "inform",
+                "information",
+                "informative"
+              ],
+              "answer": "information",
+              "explanation": "Information là uncountable → không có -s. Inform = động từ; informative = tính từ."
+            },
+            {
+              "id": "w1-e4-3",
+              "type": "mcq",
+              "prompt": "Chọn đáp án đúng",
+              "sentence": "All new _____ must attend the training session.",
+              "options": [
+                "employee",
+                "employment",
+                "employees",
+                "employ"
+              ],
+              "answer": "employees",
+              "explanation": "All new + danh từ số nhiều → employees. Employee số ít; employment = việc làm; employ = động từ."
+            },
+            {
+              "id": "w1-e4-4",
+              "type": "mcq",
+              "prompt": "Chọn đáp án đúng",
+              "sentence": "The company has invested in a new office _____.",
+              "options": [
+                "equipments",
+                "equipment",
+                "equip",
+                "equipped"
+              ],
+              "answer": "equipment",
+              "explanation": "Equipment là uncountable → không thêm -s. Equip = động từ; equipped = quá khứ phân từ."
+            },
+            {
+              "id": "w1-e4-5",
+              "type": "mcq",
+              "prompt": "Chọn đáp án đúng",
+              "sentence": "The training program will improve employees' _____.",
+              "options": [
+                "productive",
+                "productively",
+                "productivity",
+                "produce"
+              ],
+              "answer": "productivity",
+              "explanation": "Sau sở hữu cách employees' cần danh từ → productivity. Productive = tính từ; productively = trạng từ; produce = động từ/danh từ khác nghĩa."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buoi-2",
+      "number": 2,
+      "title": "Buổi 2",
+      "topic": "Chờ BTVN / slide buổi 2",
+      "status": "upcoming",
+      "goals": [
+        "Hoàn thành BTVN buổi 1 trước khi học buổi 2",
+        "Sau buổi 2: gửi link Google Doc BTVN để cập nhật lên web"
+      ],
+      "theory": [
+        {
+          "title": "Chưa có nội dung",
+          "points": [
+            "Buổi 2 sẽ được thêm ngay khi bạn gửi BTVN.",
+            "Cấu trúc: lý thuyết ngắn + quiz BTVN giống buổi 1."
+          ]
+        }
+      ],
+      "exercises": []
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+BTVN Buoi 1 - Nouns (dap an tham chieu)
+
+Exercise 1 C/U:
+1 Book C
+2 Information U
+3 Furniture U
+4 Meeting C
+5 Traffic U
+6 Water U
+7 Chair C
+8 Document C
+9 Employee C
+10 Advice U
+
+Exercise 2 Word form:
+1 approve
+2 develop
+3 solution
+4 improve
+5 organization
+
+Exercise 3 Plural:
+1 books
+2 children
+3 women
+4 countries
+5 quizzes
+
+Exercise 4 MCQ:
+1 B manager
+2 C information
+3 C employees
+4 B equipment
+5 C productivity

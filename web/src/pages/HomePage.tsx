@@ -1,0 +1,119 @@
+import { Link } from 'react-router-dom';
+import { WEEKS, getReadyLesson } from '../data/weeks';
+import { WEEKLY_ROUTINE, WEEK1_CHECKLIST } from '../data/routine';
+import { loadProgress, toggleChecklist } from '../lib/progress';
+import { useState } from 'react';
+
+export function HomePage() {
+  const [progress, setProgress] = useState(loadProgress);
+  const week = WEEKS[0];
+  const readyLesson = getReadyLesson(week);
+
+  function onToggle(id: string) {
+    setProgress(toggleChecklist(id));
+  }
+
+  const todayIndex = (new Date().getDay() + 6) % 7; // Mon=0
+  const today = WEEKLY_ROUTINE[todayIndex];
+
+  return (
+    <div className="page home">
+      <section className="hero-panel">
+        <p className="eyebrow">Lộ trình K3</p>
+        <h1>TOEIC từ 0 đến 350</h1>
+        <p className="lede">
+          Mỗi tuần 2 buổi học, mỗi buổi có BTVN riêng. Học 2 giờ/ngày: lý thuyết → quiz BTVN →
+          ôn lỗi sai.
+        </p>
+        <div className="hero-panel__actions">
+          <Link className="btn btn--primary" to={`/week/${week.id}`}>
+            Xem tuần 1 (2 buổi)
+          </Link>
+          {readyLesson && (
+            <Link
+              className="btn btn--ghost"
+              to={`/week/${week.id}/lesson/${readyLesson.id}`}
+            >
+              Vào {readyLesson.title}
+            </Link>
+          )}
+        </div>
+      </section>
+
+      <section className="panel">
+        <h2>Lịch hôm nay · {today.day}</h2>
+        <p className="panel__hint">
+          Tổng ~{today.items.reduce((s, i) => s + i.minutes, 0)} phút · nhịp 2 buổi/tuần
+        </p>
+        <ul className="routine-list">
+          {today.items.map((item) => (
+            <li key={item.id}>
+              <label className="check-row">
+                <input
+                  type="checkbox"
+                  checked={!!progress.checklist[item.id]}
+                  onChange={() => onToggle(item.id)}
+                />
+                <span>
+                  {item.label} <em>{item.minutes}′</em>
+                </span>
+              </label>
+            </li>
+          ))}
+        </ul>
+      </section>
+
+      <section className="panel">
+        <h2>Checklist tuần 1</h2>
+        <ul className="routine-list">
+          {WEEK1_CHECKLIST.map((item) => (
+            <li key={item.id}>
+              <label className="check-row">
+                <input
+                  type="checkbox"
+                  checked={!!progress.checklist[item.id]}
+                  onChange={() => onToggle(item.id)}
+                />
+                <span>{item.label}</span>
+              </label>
+            </li>
+          ))}
+        </ul>
+      </section>
+
+      <section className="panel panel--split">
+        <div>
+          <h2>Tuần đang mở</h2>
+          <p>
+            <strong>{week.title}</strong> — {week.summary}
+          </p>
+          <ul className="goal-list">
+            {week.lessons.map((lesson) => (
+              <li key={lesson.id}>
+                {lesson.title}: {lesson.status === 'ready' ? 'đã có BTVN' : 'chờ BTVN buổi 2'}
+              </li>
+            ))}
+          </ul>
+          <Link to={`/week/${week.id}`}>Mở tuần 1 →</Link>
+        </div>
+        <div>
+          <h2>Mở rộng</h2>
+          <ul className="link-list">
+            <li>
+              <Link to="/part5">Bank Part 5 (10 câu)</Link>
+            </li>
+            <li>
+              <Link to="/mock">Mini mock có timer</Link>
+            </li>
+            <li>
+              <Link to="/wrong">Nhật ký lỗi sai</Link>
+            </li>
+            <li>
+              <Link to="/progress">Xem tiến độ</Link>
+            </li>
+          </ul>
+        </div>
+      </section>
+    </div>
+  );
+}
