@@ -40,7 +40,7 @@ export function PracticePage() {
           <li>Countable / Uncountable mở rộng</li>
           <li>Word family</li>
           <li>Số nhiều mở rộng</li>
-          <li>Marketing vocabulary</li>
+          <li>Web / Frontend vocabulary</li>
           <li>
             Rồi sang <Link to="/part5">Part 5</Link> / <Link to="/mock">Mini mock</Link>
           </li>

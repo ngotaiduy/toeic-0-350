@@ -2,13 +2,13 @@
   "id": "week-01",
   "number": 1,
   "title": "Tuần 1",
-  "summary": "Mỗi tuần 2 buổi học; sau mỗi buổi có BTVN riêng.",
+  "summary": "Mỗi tuần 2 buổi + BTVN trên lớp. Phần học thêm trên web theo hướng Frontend / làm website.",
   "lessons": [
     {
       "id": "buoi-1",
       "number": 1,
       "title": "Buổi 1: Nouns",
-      "topic": "TOEIC – Marketing & Advertising",
+      "topic": "BTVN khóa K3 · Grammar: Nouns (bài trên lớp)",
       "status": "ready",
       "goals": [
         "Phân biệt danh từ đếm được (Countable) và không đếm được (Uncountable)",

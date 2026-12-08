@@ -49,8 +49,8 @@ export function VocabPage() {
       <p className="eyebrow">Từ vựng mở rộng</p>
       <h1>Học từ mới</h1>
       <p className="lede">
-        30 từ quanh Nouns + Marketing/Advertising. Flashcard hoặc xem danh sách; đánh dấu Đang học /
-        Đã thuộc.
+        30 từ cho Frontend Dev làm website (feature, deploy, feedback…). Flashcard hoặc danh sách;
+        đánh dấu Đang học / Đã thuộc.
       </p>
 
       <section className="stats">

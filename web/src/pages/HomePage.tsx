@@ -22,7 +22,8 @@ export function HomePage() {
         <p className="eyebrow">Lộ trình K3</p>
         <h1>TOEIC từ 0 đến 350</h1>
         <p className="lede">
-          BTVN trên lớp + học thêm: từ vựng, luyện mở rộng, Part 5. Mỗi tuần 2 buổi · 2 giờ/ngày.
+          BTVN khóa K3 trên lớp + học thêm theo nghề Frontend/làm website: từ vựng IT, luyện Part 5,
+          2 buổi/tuần · 2 giờ/ngày.
         </p>
         <div className="hero-panel__actions">
           <Link className="btn btn--primary" to="/learn">

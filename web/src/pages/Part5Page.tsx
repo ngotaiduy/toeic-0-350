@@ -7,7 +7,7 @@ export function Part5Page() {
       <p className="eyebrow">Giai đoạn B</p>
       <h1>Part 5 — Noun & word form</h1>
       <p className="lede">
-        15 câu mở rộng (nouns + marketing). Luyện trước khi làm mini mock có timer.
+        15 câu nouns/word form trong ngữ cảnh làm web & frontend.
       </p>
       <QuizPlayer
         weekId="part5"

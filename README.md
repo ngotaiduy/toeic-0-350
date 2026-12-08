@@ -1,6 +1,6 @@
 # TOEIC 0 → 350
 
-Website ôn tập TOEIC K3: mỗi tuần 2 buổi học, sau mỗi buổi có BTVN trên web.
+Website ôn tập TOEIC K3 (0→350): BTVN theo buổi học trên lớp + học thêm tiếng Anh nghề cho Frontend Dev làm website.
 
 ## Website online
 

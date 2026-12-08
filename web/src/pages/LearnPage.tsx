@@ -9,7 +9,8 @@ export function LearnPage() {
       <p className="eyebrow">Kiến thức mở rộng</p>
       <h1>Học thêm</h1>
       <p className="lede">
-        Ngoài BTVN trên lớp: học từ mới, luyện thêm, mẹo Part 5 và lộ trình ôn mỗi ngày.
+        BTVN giữ theo lớp. Phần này bổ sung tiếng Anh nghề cho Frontend Dev làm website: từ mới,
+        drills, mẹo Part 5.
       </p>
 
       <section className="panel panel--split">

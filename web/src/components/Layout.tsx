@@ -18,7 +18,7 @@ export function Layout() {
       <header className="site-header">
         <div className="site-header__brand">
           <span className="site-header__mark">TOEIC</span>
-          <span className="site-header__sub">K3 · 0→350</span>
+          <span className="site-header__sub">K3 · FE Dev · 0→350</span>
         </div>
         <nav className="site-nav" aria-label="Điều hướng chính">
           {links.map((link) => (
@@ -39,7 +39,7 @@ export function Layout() {
         <Outlet />
       </main>
       <footer className="site-footer">
-        BTVN trên lớp + từ vựng/luyện mở rộng · 2 buổi/tuần · 2 giờ/ngày
+        BTVN trên lớp + từ vựng Frontend/Web · 2 buổi/tuần · 2 giờ/ngày
       </footer>
     </div>
   );
