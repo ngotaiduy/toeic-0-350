@@ -37,14 +37,14 @@ export function WeekPage() {
                   <h3>
                     {lesson.title}{' '}
                     <span className="meta">
-                      {upcoming ? '· Chờ BTVN' : '· Đã có BTVN'}
+                      {upcoming ? '· Chờ tài liệu' : '· Đã mở'}
                     </span>
                   </h3>
                   <p>{lesson.topic}</p>
                   <p className="meta">
                     {upcoming
-                      ? 'Gửi link Google Doc sau buổi học để mở khóa quiz'
-                      : `${doneCount}/${lesson.exercises.length} bài đã làm`}
+                      ? 'Gửi link slide / Form sau buổi học để mở khóa'
+                      : `${doneCount}/${lesson.exercises.length} quiz đã làm`}
                   </p>
                 </div>
                 <Link

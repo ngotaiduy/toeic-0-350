@@ -1,6 +1,7 @@
 import { HashRouter, Route, Routes } from 'react-router-dom';
 import { Layout } from './components/Layout';
 import { HomePage } from './pages/HomePage';
+import { WeeksPage } from './pages/WeeksPage';
 import { WeekPage } from './pages/WeekPage';
 import { LessonPage } from './pages/LessonPage';
 import { QuizPage } from './pages/QuizPage';
@@ -23,6 +24,7 @@ export default function App() {
           <Route path="vocab" element={<VocabPage />} />
           <Route path="practice" element={<PracticePage />} />
           <Route path="practice/:drillId" element={<PracticeDrillPage />} />
+          <Route path="weeks" element={<WeeksPage />} />
           <Route path="week/:weekId" element={<WeekPage />} />
           <Route path="week/:weekId/lesson/:lessonId" element={<LessonPage />} />
           <Route

@@ -8,7 +8,6 @@ import { loadProgress } from '../lib/progress';
 
 export function ProgressPage() {
   const [progress] = useState(loadProgress);
-  const week = WEEKS[0];
 
   const routineDone = useMemo(() => {
     const ids = WEEKLY_ROUTINE.flatMap((d) => d.items.map((i) => i.id));
@@ -54,45 +53,66 @@ export function ProgressPage() {
         </div>
       </section>
 
-      {week.lessons.map((lesson) => (
-        <section className="panel" key={lesson.id}>
-          <h2>
-            {lesson.title} — BTVN
-          </h2>
-          {lesson.exercises.length === 0 ? (
-            <p className="panel__hint">Chưa có bài tập. Gửi BTVN sau buổi học để mở khóa.</p>
-          ) : (
-            <ul className="score-table">
-              {lesson.exercises.map((ex) => {
-                const attempt = progress.attempts.find(
-                  (a) =>
-                    a.weekId === week.id &&
-                    a.lessonId === lesson.id &&
-                    a.exerciseId === ex.id,
-                );
-                return (
-                  <li key={ex.id}>
-                    <span>{ex.title}</span>
-                    <span>
-                      {attempt ? (
-                        <>
-                          {attempt.score}/{attempt.total} (
-                          {Math.round((attempt.score / attempt.total) * 100)}%)
-                        </>
-                      ) : (
-                        'Chưa làm'
-                      )}
-                    </span>
-                    <Link to={`/week/${week.id}/lesson/${lesson.id}/quiz/${ex.id}`}>
-                      Làm
-                    </Link>
-                  </li>
-                );
-              })}
-            </ul>
+      {WEEKS.flatMap((week) =>
+        week.lessons
+          .filter((lesson) => lesson.status === 'ready')
+          .map((lesson) => (
+            <section className="panel" key={`${week.id}-${lesson.id}`}>
+              <h2>
+                {week.title} · {lesson.title}
+              </h2>
+              {lesson.exercises.length === 0 ? (
+                <p className="panel__hint">Chưa có bài tập. Gửi BTVN sau buổi học để mở khóa.</p>
+              ) : (
+                <ul className="score-table">
+                  {lesson.exercises.map((ex) => {
+                    const attempt = progress.attempts.find(
+                      (a) =>
+                        a.weekId === week.id &&
+                        a.lessonId === lesson.id &&
+                        a.exerciseId === ex.id,
+                    );
+                    return (
+                      <li key={ex.id}>
+                        <span>{ex.title}</span>
+                        <span>
+                          {attempt ? (
+                            <>
+                              {attempt.score}/{attempt.total} (
+                              {Math.round((attempt.score / attempt.total) * 100)}%)
+                            </>
+                          ) : (
+                            'Chưa làm'
+                          )}
+                        </span>
+                        <Link to={`/week/${week.id}/lesson/${lesson.id}/quiz/${ex.id}`}>
+                          Làm
+                        </Link>
+                      </li>
+                    );
+                  })}
+                </ul>
+              )}
+            </section>
+          )),
+      )}
+
+      <section className="panel">
+        <h2>Buổi chờ mở (3→12)</h2>
+        <ul className="goal-list">
+          {WEEKS.flatMap((week) =>
+            week.lessons
+              .filter((l) => l.status === 'upcoming')
+              .map((l) => (
+                <li key={`${week.id}-${l.id}`}>
+                  <Link to={`/week/${week.id}/lesson/${l.id}`}>
+                    {week.title} · {l.title}
+                  </Link>
+                </li>
+              )),
           )}
-        </section>
-      ))}
+        </ul>
+      </section>
 
       <section className="panel">
         <h2>Lịch 2 giờ / ngày</h2>

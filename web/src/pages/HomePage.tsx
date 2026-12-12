@@ -1,12 +1,12 @@
 import { Link } from 'react-router-dom';
-import { WEEKS, getReadyLesson } from '../data/weeks';
+import { WEEKS, getActiveWeek, getReadyLesson } from '../data/weeks';
 import { WEEKLY_ROUTINE, WEEK1_CHECKLIST } from '../data/routine';
 import { loadProgress, toggleChecklist } from '../lib/progress';
 import { useState } from 'react';
 
 export function HomePage() {
   const [progress, setProgress] = useState(loadProgress);
-  const week = WEEKS[0];
+  const week = getActiveWeek();
   const readyLesson = getReadyLesson(week);
 
   function onToggle(id: string) {
@@ -86,18 +86,23 @@ export function HomePage() {
 
       <section className="panel panel--split">
         <div>
-          <h2>Tuần đang mở</h2>
+          <h2>Lộ trình 12 buổi</h2>
           <p>
-            <strong>{week.title}</strong> — {week.summary}
+            Đang học <strong>{week.title}</strong> — {week.summary}
           </p>
           <ul className="goal-list">
-            {week.lessons.map((lesson) => (
-              <li key={lesson.id}>
-                {lesson.title}: {lesson.status === 'ready' ? 'đã có BTVN' : 'chờ BTVN buổi 2'}
-              </li>
-            ))}
+            {WEEKS.map((w) => {
+              const ready = w.lessons.filter((l) => l.status === 'ready').length;
+              return (
+                <li key={w.id}>
+                  <Link to={`/week/${w.id}`}>
+                    {w.title}: {ready}/{w.lessons.length} buổi đã mở
+                  </Link>
+                </li>
+              );
+            })}
           </ul>
-          <Link to={`/week/${week.id}`}>Mở tuần 1 →</Link>
+          <Link to="/weeks">Xem tất cả tuần →</Link>
         </div>
         <div>
           <h2>Mở rộng</h2>

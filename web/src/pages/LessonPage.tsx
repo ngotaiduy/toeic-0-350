@@ -26,6 +26,30 @@ export function LessonPage() {
       <h1>{lesson.title}</h1>
       <p className="lede">{lesson.topic}</p>
 
+      {(lesson.slideUrl || lesson.homeworkUrl) && (
+        <section className="panel">
+          <h2>Tài liệu lớp</h2>
+          {lesson.homeworkNote && <p className="panel__hint">{lesson.homeworkNote}</p>}
+          <div className="hero-panel__actions">
+            {lesson.slideUrl && (
+              <a className="btn btn--ghost" href={lesson.slideUrl} target="_blank" rel="noreferrer">
+                Xem slide buổi {lesson.number}
+              </a>
+            )}
+            {lesson.homeworkUrl && (
+              <a
+                className="btn btn--primary"
+                href={lesson.homeworkUrl}
+                target="_blank"
+                rel="noreferrer"
+              >
+                Nộp BTVN (Google Form)
+              </a>
+            )}
+          </div>
+        </section>
+      )}
+
       <section className="panel">
         <h2>Mục tiêu buổi học</h2>
         <ul className="goal-list">
@@ -50,11 +74,21 @@ export function LessonPage() {
       </section>
 
       <section className="panel">
-        <h2>BTVN sau buổi học</h2>
+        <h2>{lesson.homeworkUrl ? 'Ôn trên web (bổ sung form lớp)' : 'BTVN sau buổi học'}</h2>
         {upcoming || lesson.exercises.length === 0 ? (
           <p>
-            Chưa có BTVN buổi {lesson.number}. Sau giờ học, gửi link Google Doc — mình sẽ
-            thêm quiz + giải thích vào đây.
+            Chưa có bài ôn buổi {lesson.number}. Sau giờ học, gửi link Google Form / Doc —
+            mình sẽ thêm quiz + giải thích vào đây.
+            {lesson.homeworkUrl && (
+              <>
+                {' '}
+                Trong lúc đó hãy{' '}
+                <a href={lesson.homeworkUrl} target="_blank" rel="noreferrer">
+                  nộp BTVN trên Google Form
+                </a>
+                .
+              </>
+            )}
           </p>
         ) : (
           <ul className="exercise-list">
@@ -76,7 +110,7 @@ export function LessonPage() {
                     className="btn btn--primary"
                     to={`/week/${week.id}/lesson/${lesson.id}/quiz/${ex.id}`}
                   >
-                    Làm BTVN
+                    Làm quiz
                   </Link>
                 </li>
               );

@@ -1,0 +1,50 @@
+{
+  "id": "week-03",
+  "number": 3,
+  "title": "Tuần 3",
+  "summary": "Buổi 5–6 · chờ slide / BTVN trên lớp.",
+  "lessons": [
+    {
+      "id": "buoi-5",
+      "number": 5,
+      "title": "Buổi 5",
+      "topic": "Chờ slide / BTVN buổi 5",
+      "status": "upcoming",
+      "goals": [
+        "Hoàn thành buổi trước trước khi học buổi 5",
+        "Sau buổi 5: gửi link slide + Google Form/Doc BTVN để cập nhật lên web"
+      ],
+      "theory": [
+        {
+          "title": "Chưa có nội dung",
+          "points": [
+            "Buổi 5 sẽ được thêm ngay khi bạn gửi slide / BTVN.",
+            "Cấu trúc: lý thuyết ngắn + quiz giống buổi 1–2."
+          ]
+        }
+      ],
+      "exercises": []
+    },
+    {
+      "id": "buoi-6",
+      "number": 6,
+      "title": "Buổi 6",
+      "topic": "Chờ slide / BTVN buổi 6",
+      "status": "upcoming",
+      "goals": [
+        "Hoàn thành buổi trước trước khi học buổi 6",
+        "Sau buổi 6: gửi link slide + Google Form/Doc BTVN để cập nhật lên web"
+      ],
+      "theory": [
+        {
+          "title": "Chưa có nội dung",
+          "points": [
+            "Buổi 6 sẽ được thêm ngay khi bạn gửi slide / BTVN.",
+            "Cấu trúc: lý thuyết ngắn + quiz giống buổi 1–2."
+          ]
+        }
+      ],
+      "exercises": []
+    }
+  ]
+}

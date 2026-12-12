@@ -57,6 +57,11 @@ export interface LessonData {
   goals: string[];
   theory: TheoryBlock[];
   exercises: Exercise[];
+  /** Class slide / PDF on Drive */
+  slideUrl?: string;
+  /** Official homework (Google Form / Doc) — submit for class */
+  homeworkUrl?: string;
+  homeworkNote?: string;
 }
 
 export interface WeekData {

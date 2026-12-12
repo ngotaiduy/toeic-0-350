@@ -73,7 +73,7 @@ export const WEEK1_CHECKLIST = [
   { id: 'c-word', label: 'Chọn đúng noun/verb theo vị trí trống' },
   { id: 'c-vocab20', label: 'Flashcard: đánh dấu ≥ 20 từ (Đang học/Đã thuộc)' },
   { id: 'c-extra1', label: 'Xong ≥ 2 bộ luyện mở rộng' },
-  { id: 'c-buoi2-send', label: 'Gửi link BTVN buổi 2 sau giờ học' },
-  { id: 'c-buoi2-done', label: 'Hoàn thành BTVN buổi 2 trên web ≥ 80%' },
+  { id: 'c-buoi2-form', label: 'Nộp BTVN buổi 2 trên Google Form (hạn CN 13/12 · 13h)' },
+  { id: 'c-buoi2-done', label: 'Hoàn thành quiz ôn buổi 2 trên web ≥ 80%' },
   { id: 'c-week-review', label: 'Ôn lại lỗi sai của cả 2 buổi trong tuần' },
 ];

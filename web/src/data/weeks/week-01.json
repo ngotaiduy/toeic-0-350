@@ -10,6 +10,7 @@
       "title": "Buổi 1: Nouns",
       "topic": "BTVN khóa K3 · Grammar: Nouns (bài trên lớp)",
       "status": "ready",
+      "slideUrl": "https://drive.google.com/file/d/183U0o9L-bFrZmWScZANY-7if8uco2AXa/view",
       "goals": [
         "Phân biệt danh từ đếm được (Countable) và không đếm được (Uncountable)",
         "Chọn đúng dạng từ: noun vs verb trong câu TOEIC",
@@ -327,23 +328,603 @@
     {
       "id": "buoi-2",
       "number": 2,
-      "title": "Buổi 2",
-      "topic": "Chờ BTVN / slide buổi 2",
-      "status": "upcoming",
+      "title": "Buổi 2: Articles & Verbs",
+      "topic": "BTVN khóa K3 · Mạo từ (a/an/the) + động từ (to be, thường, trạng thái) + từ vựng công việc",
+      "status": "ready",
+      "slideUrl": "https://drive.google.com/file/d/1O_OZPIS6UPeSaPzZYeoWrNYznfvggT05/view",
+      "homeworkUrl": "https://forms.gle/587BLKbhYP4zWcgx7",
+      "homeworkNote": "BTVN chính thức = Google Form 30 câu (Part 1–3). Quiz trên web trùng đề form để luyện + xem giải thích; vẫn phải nộp Form trước 13h00 CN 13/12/2026.",
       "goals": [
-        "Hoàn thành BTVN buổi 1 trước khi học buổi 2",
-        "Sau buổi 2: gửi link Google Doc BTVN để cập nhật lên web"
+        "Part 1: chọn đúng mạo từ / từ vựng / dạng từ trong câu TOEIC",
+        "Part 2: điền từ công việc (attend, email, deadline, task… — mỗi từ 1 lần)",
+        "Part 3: chọn a / an / the / Ø cho 10 chỗ trống",
+        "Nộp Google Form đúng hạn để tính điểm lớp"
       ],
       "theory": [
         {
-          "title": "Chưa có nội dung",
+          "title": "Mạo từ (Articles) là gì?",
           "points": [
-            "Buổi 2 sẽ được thêm ngay khi bạn gửi BTVN.",
-            "Cấu trúc: lý thuyết ngắn + quiz BTVN giống buổi 1."
+            "Mạo từ báo hiệu danh từ đi sau là đã xác định hay chưa xác định.",
+            "Ví dụ: I saw a dog yesterday. The dog was very cute.",
+            "Ví dụ: A customer called this morning. The customer wants to speak to the manager."
+          ]
+        },
+        {
+          "title": "A / An — mạo từ bất định",
+          "points": [
+            "Dùng với danh từ đếm được số ít khi nhắc lần đầu, hoặc nghề nghiệp: I am a doctor.",
+            "We hired an experienced employee to manage the project.",
+            "Danh từ đếm được số ít gần như luôn cần a/an, the, hoặc my/this… — không đứng một mình.",
+            "An + danh từ bắt đầu bằng NGUYÊN ÂM về âm thanh: an apple, an hour, an honest employee.",
+            "A + phụ âm về âm thanh: a university, a useful tool."
+          ]
+        },
+        {
+          "title": "The — mạo từ xác định",
+          "points": [
+            "Dùng khi người nghe đã biết đối tượng; sự vật duy nhất; so sánh nhất / số thứ tự.",
+            "Dùng khi có cụm từ xác định: The products on the top shelf are on sale.",
+            "The products that we launched last month are selling well."
+          ]
+        },
+        {
+          "title": "Khi nào KHÔNG dùng mạo từ",
+          "points": [
+            "Danh từ không đếm được / số nhiều mang nghĩa khái quát: Information is important. Employees should follow company policies.",
+            "Nhưng nhóm cụ thể vẫn dùng the: The information in this report is accurate.",
+            "Thường không dùng trước tên riêng (người, thành phố, quốc gia, công ty…).",
+            "Ngày tháng, ngôn ngữ, môn học mang nghĩa khái quát: I was born in July. Spanish is a Latin language."
+          ]
+        },
+        {
+          "title": "Động từ (Verbs) — 3 nhóm phổ biến",
+          "points": [
+            "Động từ chỉ hành động hoặc trạng thái của chủ ngữ — bắt buộc để có câu hoàn chỉnh.",
+            "To be: tuổi / quốc tịch / nghề; tính từ; vị trí / thời gian — I am a student. She is tired. It is 8pm.",
+            "Động từ thường (action): walk, wash, run, eat, jump, sing…",
+            "Động từ trạng thái (stative): cảm xúc, suy nghĩ, sở hữu, giác quan — thường KHÔNG dùng dạng tiếp diễn."
+          ]
+        },
+        {
+          "title": "Stative verbs thường gặp",
+          "points": [
+            "Cảm xúc: like, love, hate, want, need — I need a new laptop.",
+            "Suy nghĩ: know, understand, remember, believe, forget — I often forget my password.",
+            "Đo lường / tính chất: cost, weigh, contain, measure, consist of.",
+            "Sở hữu: have, own, belong to, possess, lack.",
+            "Giác quan / vẻ ngoài: see, hear, seem, sound, smell.",
+            "Sai → đúng: I am knowing him. → I know him. / This bag is belonging to me. → This bag belongs to me."
+          ]
+        },
+        {
+          "title": "Từ vựng: Daily work (slide)",
+          "points": [
+            "update — cập nhật: Please update the customer list.",
+            "handle — xử lý: She handles customer complaints.",
+            "organize — tổ chức: We organized a meeting on Monday.",
+            "prepare — chuẩn bị: He is preparing the sales report.",
+            "submit — nộp: Please submit the form by Friday."
+          ]
+        },
+        {
+          "title": "Từ vựng BTVN Part 2 (word bank)",
+          "points": [
+            "attend — tham dự: attend the weekly team meeting",
+            "email — email: send an email to the manager",
+            "colleague — đồng nghiệp: My colleague helped me…",
+            "prepare — chuẩn bị: prepare a presentation",
+            "complete — hoàn thành: complete all assigned tasks",
+            "document — tài liệu: read the attached document",
+            "schedule — lịch trình: a work schedule",
+            "meeting — cuộc họp: an important meeting to discuss…",
+            "deadline — hạn chót: a strict deadline for submitting…",
+            "task — nhiệm vụ: completing their daily task"
           ]
         }
       ],
-      "exercises": []
+      "exercises": [
+        {
+          "id": "ex1",
+          "title": "PHẦN 1. Multiple Choice (Form)",
+          "instruction": "Chọn đáp án đúng nhất để hoàn thành câu. (Giống BTVN Form · 10 câu)",
+          "questions": [
+            {
+              "id": "w1b2-p1-1",
+              "type": "mcq",
+              "prompt": "Question 1",
+              "sentence": "The company plans to launch _____ new advertising campaign next month.",
+              "options": [
+                "A. a",
+                "B. an",
+                "C. the",
+                "D. Ø"
+              ],
+              "answer": "A. a",
+              "explanation": "new advertising campaign = danh từ đếm được số ít, nhắc lần đầu, phụ âm → a."
+            },
+            {
+              "id": "w1b2-p1-2",
+              "type": "mcq",
+              "prompt": "Question 2",
+              "sentence": "The marketing team wants to _____ more customers through online advertising.",
+              "options": [
+                "A. reach",
+                "B. refuse",
+                "C. borrow",
+                "D. avoid"
+              ],
+              "answer": "A. reach",
+              "explanation": "reach customers = tiếp cận / thu hút khách hàng qua quảng cáo."
+            },
+            {
+              "id": "w1b2-p1-3",
+              "type": "mcq",
+              "prompt": "Question 3",
+              "sentence": "The company received several _____ from potential customers.",
+              "options": [
+                "A. request",
+                "B. requests",
+                "C. requesting",
+                "D. requester"
+              ],
+              "answer": "B. requests",
+              "explanation": "several + danh từ số nhiều → requests."
+            },
+            {
+              "id": "w1b2-p1-4",
+              "type": "mcq",
+              "prompt": "Question 4",
+              "sentence": "Please check _____ information on the company's official website.",
+              "options": [
+                "A. a",
+                "B. an",
+                "C. the",
+                "D. Ø"
+              ],
+              "answer": "C. the",
+              "explanation": "information + cụm xác định on the company's official website → the information."
+            },
+            {
+              "id": "w1b2-p1-5",
+              "type": "mcq",
+              "prompt": "Question 5",
+              "sentence": "The manager needs to _____ the latest sales report before the meeting.",
+              "options": [
+                "A. review",
+                "B. attend",
+                "C. borrow",
+                "D. purchase"
+              ],
+              "answer": "A. review",
+              "explanation": "review a report = xem xét / duyệt báo cáo trước họp."
+            },
+            {
+              "id": "w1b2-p1-6",
+              "type": "mcq",
+              "prompt": "Question 6",
+              "sentence": "The advertising agency has many experienced _____.",
+              "options": [
+                "A. design",
+                "B. designer",
+                "C. designers",
+                "D. designing"
+              ],
+              "answer": "C. designers",
+              "explanation": "many + danh từ số nhiều (người) → designers."
+            },
+            {
+              "id": "w1b2-p1-7",
+              "type": "mcq",
+              "prompt": "Question 7",
+              "sentence": "The company decided to open _____ new office in Singapore.",
+              "options": [
+                "A. a",
+                "B. an",
+                "C. the",
+                "D. Ø"
+              ],
+              "answer": "A. a",
+              "explanation": "new office = đếm được số ít, lần đầu, phụ âm → a."
+            },
+            {
+              "id": "w1b2-p1-8",
+              "type": "mcq",
+              "prompt": "Question 8",
+              "sentence": "Customers can _____ their orders through the company's website.",
+              "options": [
+                "A. track",
+                "B. invite",
+                "C. divide",
+                "D. complain"
+              ],
+              "answer": "A. track",
+              "explanation": "track orders = theo dõi đơn hàng trên website."
+            },
+            {
+              "id": "w1b2-p1-9",
+              "type": "mcq",
+              "prompt": "Question 9",
+              "sentence": "The marketing department is preparing several promotional _____ for the new product.",
+              "options": [
+                "A. material",
+                "B. materials",
+                "C. materially",
+                "D. materialize"
+              ],
+              "answer": "B. materials",
+              "explanation": "several + số nhiều → materials (tài liệu khuyến mãi)."
+            },
+            {
+              "id": "w1b2-p1-10",
+              "type": "mcq",
+              "prompt": "Question 10",
+              "sentence": "The company needs to _____ its website with updated product information.",
+              "options": [
+                "A. update",
+                "B. avoid",
+                "C. refuse",
+                "D. attend"
+              ],
+              "answer": "A. update",
+              "explanation": "update the website = cập nhật website (đúng từ vựng buổi 2)."
+            }
+          ]
+        },
+        {
+          "id": "ex2",
+          "title": "PHẦN 2. Vocabulary – Fill in the blanks (Form)",
+          "instruction": "Chọn từ trong word bank (mỗi từ dùng 1 lần): attend | colleague | complete | deadline | document | email | meeting | prepare | schedule | task",
+          "questions": [
+            {
+              "id": "w1b2-p2-1",
+              "type": "mcq",
+              "prompt": "1",
+              "sentence": "All employees must __________ the weekly team meeting on Monday morning.",
+              "options": [
+                "attend",
+                "colleague",
+                "complete",
+                "deadline",
+                "document",
+                "email",
+                "meeting",
+                "prepare",
+                "schedule",
+                "task"
+              ],
+              "answer": "attend",
+              "explanation": "attend a meeting = tham dự cuộc họp."
+            },
+            {
+              "id": "w1b2-p2-2",
+              "type": "mcq",
+              "prompt": "2",
+              "sentence": "Please send an __________ to the manager before the end of the day.",
+              "options": [
+                "attend",
+                "colleague",
+                "complete",
+                "deadline",
+                "document",
+                "email",
+                "meeting",
+                "prepare",
+                "schedule",
+                "task"
+              ],
+              "answer": "email",
+              "explanation": "an email → email (mạo từ an + nguyên âm)."
+            },
+            {
+              "id": "w1b2-p2-3",
+              "type": "mcq",
+              "prompt": "3",
+              "sentence": "My __________ helped me finish the project before the deadline.",
+              "options": [
+                "attend",
+                "colleague",
+                "complete",
+                "deadline",
+                "document",
+                "email",
+                "meeting",
+                "prepare",
+                "schedule",
+                "task"
+              ],
+              "answer": "colleague",
+              "explanation": "colleague = đồng nghiệp."
+            },
+            {
+              "id": "w1b2-p2-4",
+              "type": "mcq",
+              "prompt": "4",
+              "sentence": "The marketing team needs to __________ a presentation for tomorrow's meeting.",
+              "options": [
+                "attend",
+                "colleague",
+                "complete",
+                "deadline",
+                "document",
+                "email",
+                "meeting",
+                "prepare",
+                "schedule",
+                "task"
+              ],
+              "answer": "prepare",
+              "explanation": "prepare a presentation = chuẩn bị bài thuyết trình."
+            },
+            {
+              "id": "w1b2-p2-5",
+              "type": "mcq",
+              "prompt": "5",
+              "sentence": "Employees must __________ all assigned tasks before Friday.",
+              "options": [
+                "attend",
+                "colleague",
+                "complete",
+                "deadline",
+                "document",
+                "email",
+                "meeting",
+                "prepare",
+                "schedule",
+                "task"
+              ],
+              "answer": "complete",
+              "explanation": "complete tasks = hoàn thành nhiệm vụ."
+            },
+            {
+              "id": "w1b2-p2-6",
+              "type": "mcq",
+              "prompt": "6",
+              "sentence": "Please read the attached __________ carefully before signing it.",
+              "options": [
+                "attend",
+                "colleague",
+                "complete",
+                "deadline",
+                "document",
+                "email",
+                "meeting",
+                "prepare",
+                "schedule",
+                "task"
+              ],
+              "answer": "document",
+              "explanation": "attached document = tài liệu đính kèm (đọc trước khi ký)."
+            },
+            {
+              "id": "w1b2-p2-7",
+              "type": "mcq",
+              "prompt": "7",
+              "sentence": "The project manager created a work __________ for the entire team.",
+              "options": [
+                "attend",
+                "colleague",
+                "complete",
+                "deadline",
+                "document",
+                "email",
+                "meeting",
+                "prepare",
+                "schedule",
+                "task"
+              ],
+              "answer": "schedule",
+              "explanation": "work schedule = lịch làm việc."
+            },
+            {
+              "id": "w1b2-p2-8",
+              "type": "mcq",
+              "prompt": "8",
+              "sentence": "We have a very important __________ to discuss with the department manager.",
+              "options": [
+                "attend",
+                "colleague",
+                "complete",
+                "deadline",
+                "document",
+                "email",
+                "meeting",
+                "prepare",
+                "schedule",
+                "task"
+              ],
+              "answer": "meeting",
+              "explanation": "important meeting to discuss… = cuộc họp quan trọng."
+            },
+            {
+              "id": "w1b2-p2-9",
+              "type": "mcq",
+              "prompt": "9",
+              "sentence": "The company has set a strict __________ for submitting the annual report.",
+              "options": [
+                "attend",
+                "colleague",
+                "complete",
+                "deadline",
+                "document",
+                "email",
+                "meeting",
+                "prepare",
+                "schedule",
+                "task"
+              ],
+              "answer": "deadline",
+              "explanation": "strict deadline = hạn chót nghiêm ngặt."
+            },
+            {
+              "id": "w1b2-p2-10",
+              "type": "mcq",
+              "prompt": "10",
+              "sentence": "Each employee is responsible for completing their daily __________.",
+              "options": [
+                "attend",
+                "colleague",
+                "complete",
+                "deadline",
+                "document",
+                "email",
+                "meeting",
+                "prepare",
+                "schedule",
+                "task"
+              ],
+              "answer": "task",
+              "explanation": "daily task = nhiệm vụ hằng ngày."
+            }
+          ]
+        },
+        {
+          "id": "ex3",
+          "title": "PHẦN 3. Articles – Fill in the blanks (Form)",
+          "instruction": "Chọn a, an, the hoặc Ø (không có mạo từ).",
+          "questions": [
+            {
+              "id": "w1b2-p3-1",
+              "type": "mcq",
+              "prompt": "1",
+              "sentence": "Our company is looking for _____ new marketing assistant.",
+              "options": [
+                "a",
+                "an",
+                "the",
+                "Ø"
+              ],
+              "answer": "a",
+              "explanation": "new marketing assistant = đếm được số ít, lần đầu, phụ âm → a."
+            },
+            {
+              "id": "w1b2-p3-2",
+              "type": "mcq",
+              "prompt": "2",
+              "sentence": "She works for _____ international advertising agency.",
+              "options": [
+                "a",
+                "an",
+                "the",
+                "Ø"
+              ],
+              "answer": "an",
+              "explanation": "international bắt đầu bằng nguyên âm /ɪ/ → an."
+            },
+            {
+              "id": "w1b2-p3-3",
+              "type": "mcq",
+              "prompt": "3",
+              "sentence": "_____ information in this report is very useful.",
+              "options": [
+                "a",
+                "an",
+                "the",
+                "Ø"
+              ],
+              "answer": "the",
+              "explanation": "information + in this report (xác định) → the information."
+            },
+            {
+              "id": "w1b2-p3-4",
+              "type": "mcq",
+              "prompt": "4",
+              "sentence": "The company usually sends products by _____ air.",
+              "options": [
+                "a",
+                "an",
+                "the",
+                "Ø"
+              ],
+              "answer": "Ø",
+              "explanation": "by air = cụm cố định, không dùng mạo từ."
+            },
+            {
+              "id": "w1b2-p3-5",
+              "type": "mcq",
+              "prompt": "5",
+              "sentence": "We need _____ employee with strong communication skills.",
+              "options": [
+                "a",
+                "an",
+                "the",
+                "Ø"
+              ],
+              "answer": "an",
+              "explanation": "employee bắt đầu bằng nguyên âm /ɛ/ → an employee."
+            },
+            {
+              "id": "w1b2-p3-6",
+              "type": "mcq",
+              "prompt": "6",
+              "sentence": "_____ manager of the marketing department will attend the meeting.",
+              "options": [
+                "a",
+                "an",
+                "the",
+                "Ø"
+              ],
+              "answer": "the",
+              "explanation": "manager of the marketing department = đối tượng xác định → the."
+            },
+            {
+              "id": "w1b2-p3-7",
+              "type": "mcq",
+              "prompt": "7",
+              "sentence": "The company sells _____ office equipment to businesses.",
+              "options": [
+                "a",
+                "an",
+                "the",
+                "Ø"
+              ],
+              "answer": "Ø",
+              "explanation": "equipment không đếm được, nghĩa khái quát → không dùng mạo từ."
+            },
+            {
+              "id": "w1b2-p3-8",
+              "type": "mcq",
+              "prompt": "8",
+              "sentence": "They launched _____ new product last month.",
+              "options": [
+                "a",
+                "an",
+                "the",
+                "Ø"
+              ],
+              "answer": "a",
+              "explanation": "new product = đếm được số ít, lần đầu → a."
+            },
+            {
+              "id": "w1b2-p3-9",
+              "type": "mcq",
+              "prompt": "9",
+              "sentence": "Customers can find more details on _____ company's website.",
+              "options": [
+                "a",
+                "an",
+                "the",
+                "Ø"
+              ],
+              "answer": "the",
+              "explanation": "company's website = website của công ty (đã xác định) → the."
+            },
+            {
+              "id": "w1b2-p3-10",
+              "type": "mcq",
+              "prompt": "10",
+              "sentence": "We usually have _____ lunch at 12 p.m.",
+              "options": [
+                "a",
+                "an",
+                "the",
+                "Ø"
+              ],
+              "answer": "Ø",
+              "explanation": "have lunch = bữa ăn mang nghĩa khái quát → thường không dùng mạo từ."
+            }
+          ]
+        }
+      ]
     }
   ]
 }

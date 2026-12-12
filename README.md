@@ -19,5 +19,5 @@ npm run dev
 ## Cấu trúc
 
 - `web/` — app Vite + React
-- `materials/` — ghi chú / export BTVN
-- Mỗi tuần = 2 buổi (`lessons[]`), mỗi buổi có BTVN riêng
+- `materials/buoi-1` … `buoi-12` — slide / export BTVN từng buổi
+- Mỗi tuần = 2 buổi (`web/src/data/weeks/week-XX.json`), lộ trình 6 tuần · 12 buổi
