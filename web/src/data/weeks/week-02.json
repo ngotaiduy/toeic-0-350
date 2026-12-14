@@ -2,24 +2,74 @@
   "id": "week-02",
   "number": 2,
   "title": "Tuần 2",
-  "summary": "Buổi 3–4 · chờ slide / BTVN trên lớp.",
+  "summary": "Buổi 3: động từ nối, tính từ & trạng từ · Buổi 4 chờ tài liệu.",
   "lessons": [
     {
       "id": "buoi-3",
       "number": 3,
-      "title": "Buổi 3",
-      "topic": "Chờ slide / BTVN buổi 3",
-      "status": "upcoming",
+      "title": "Buổi 3: Linking verbs, Adj & Adv",
+      "topic": "BTVN khóa K3 · Động từ nối, tính từ và trạng từ + từ vựng thường gặp + Reading Part 5",
+      "status": "ready",
+      "slideUrl": "https://drive.google.com/file/d/19D6r-Y9UgylZnZjU54iluukY4oswABRX/view",
+      "homeworkNote": "Đã có slide buổi 3 (41 trang). Quiz / BTVN Form sẽ được thêm khi bạn gửi link sau giờ học.",
       "goals": [
-        "Hoàn thành buổi trước trước khi học buổi 3",
-        "Sau buổi 3: gửi link slide + Google Form/Doc BTVN để cập nhật lên web"
+        "Hiểu động từ nối (linking verbs) và phân biệt với động từ hành động",
+        "Chọn đúng tính từ sau linking verb; trạng từ bổ nghĩa động từ/tính từ",
+        "Nhận biết tính từ & trạng từ thường gặp trong TOEIC",
+        "Luyện Reading Part 5 theo chủ đề buổi học"
       ],
       "theory": [
         {
-          "title": "Chưa có nội dung",
+          "title": "Nội dung buổi 3 (theo slide)",
           "points": [
-            "Buổi 3 sẽ được thêm ngay khi bạn gửi slide / BTVN.",
-            "Cấu trúc: lý thuyết ngắn + quiz giống buổi 1–2."
+            "Chữa BTVN buổi 2",
+            "Phần 1 — Ngữ pháp: Động từ nối, tính từ và trạng từ",
+            "Phần 2 — Từ vựng: Trạng từ và tính từ thường gặp",
+            "Phần 3 — Reading Part 5",
+            "Slide đầy đủ: Drive link trên trang buổi học"
+          ]
+        },
+        {
+          "title": "Động từ nối (Linking Verbs) là gì?",
+          "points": [
+            "Linking verbs nối chủ ngữ với từ/cụm từ bổ nghĩa cho chủ ngữ — không diễn tả hành động, mà diễn tả trạng thái, đặc điểm hoặc sự thay đổi trạng thái.",
+            "Ví dụ: She is beautiful. / The food smells delicious. / The plan seems reasonable.",
+            "Sau linking verb thường dùng TÍNH TỪ (không dùng trạng từ): The soup tastes good (không: tastes well)."
+          ]
+        },
+        {
+          "title": "Các nhóm động từ nối thường gặp",
+          "points": [
+            "To be: am / is / are / was / were — She is tired.",
+            "Giác quan (sense): look, sound, smell, taste, feel — The report looks complete. That sounds great.",
+            "Trạng thái / thay đổi: seem, appear, become, get, remain, stay — The plan seems reasonable. He became successful.",
+            "Tip Part 5: trống sau look/seem/feel/become → ưu tiên tính từ mô tả chủ ngữ."
+          ]
+        },
+        {
+          "title": "Tính từ (Adjectives)",
+          "points": [
+            "Tính từ bổ nghĩa danh từ: an important meeting, a useful tool.",
+            "Vị trí: trước danh từ (a busy schedule) hoặc sau linking verb (The schedule is busy).",
+            "Trong TOEIC: nhìn vị trí trống — trước noun hoặc sau be/seem/look → thường là adjective."
+          ]
+        },
+        {
+          "title": "Trạng từ (Adverbs)",
+          "points": [
+            "Trạng từ bổ nghĩa động từ, tính từ, hoặc cả câu: work carefully, extremely important, Recently, sales increased.",
+            "Nhiều trạng từ = tính từ + -ly: quick → quickly, careful → carefully.",
+            "Sau động từ hành động thường cần trạng từ: She speaks clearly (không: speaks clear).",
+            "Tip: trống sau động từ thường (speak, work, complete…) → adverb; trống sau be/seem/look → adjective."
+          ]
+        },
+        {
+          "title": "So sánh nhanh Adj vs Adv (Part 5)",
+          "points": [
+            "The manager seems _____ → confident (adj sau linking verb).",
+            "The team completed the project _____ → successfully (adv bổ nghĩa completed).",
+            "an _____ employee → efficient (adj trước noun).",
+            "Ôn lại slide buổi 3 để lấy list từ vựng tính từ / trạng từ trên lớp."
           ]
         }
       ],
