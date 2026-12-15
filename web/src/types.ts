@@ -1,4 +1,4 @@
-export type QuestionType = 'cu' | 'wordForm' | 'plural' | 'mcq';
+export type QuestionType = 'cu' | 'wordForm' | 'plural' | 'mcq' | 'fillBlank';
 export type LessonStatus = 'ready' | 'upcoming';
 
 export interface TheoryBlock {
@@ -39,7 +39,22 @@ export interface McqQuestion extends BaseQuestion {
   answer: string;
 }
 
-export type Question = CuQuestion | WordFormQuestion | PluralQuestion | McqQuestion;
+export interface FillBlankQuestion extends BaseQuestion {
+  type: 'fillBlank';
+  sentence: string;
+  /** Base word shown as hint, e.g. RELY */
+  hint?: string;
+  answer: string;
+  /** Optional accepted variants (normalized lowercase) */
+  accept?: string[];
+}
+
+export type Question =
+  | CuQuestion
+  | WordFormQuestion
+  | PluralQuestion
+  | McqQuestion
+  | FillBlankQuestion;
 
 export interface Exercise {
   id: string;

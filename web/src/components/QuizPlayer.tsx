@@ -21,6 +21,16 @@ function getCorrectAnswer(q: Question): string {
   return q.answer;
 }
 
+function isAnswerCorrect(q: Question, user: string): boolean {
+  const normalized = normalize(user);
+  if (!normalized) return false;
+  if (normalized === normalize(getCorrectAnswer(q))) return true;
+  if (q.type === 'fillBlank' && q.accept?.some((a) => normalize(a) === normalized)) {
+    return true;
+  }
+  return false;
+}
+
 export function QuizPlayer({
   weekId,
   lessonId = 'general',
@@ -76,7 +86,7 @@ export function QuizPlayer({
     if (!submitted) return 0;
     return questions.reduce((acc, q) => {
       const user = answers[q.id] ?? '';
-      return acc + (normalize(user) === normalize(getCorrectAnswer(q)) ? 1 : 0);
+      return acc + (isAnswerCorrect(q, user) ? 1 : 0);
     }, 0);
   }, [submitted, answers, questions]);
 
@@ -92,13 +102,15 @@ export function QuizPlayer({
     for (const q of questions) {
       const user = finalAnswers[q.id] ?? '';
       const correct = getCorrectAnswer(q);
-      if (normalize(user) === normalize(correct)) {
+      if (isAnswerCorrect(q, user)) {
         correctCount += 1;
       } else {
         let promptText = q.prompt;
         if (q.type === 'cu') promptText = `${q.noun} (C/U)`;
         else if (q.type === 'plural') promptText = `${q.singular} → ?`;
-        else if (q.type === 'wordForm' || q.type === 'mcq') promptText = q.sentence;
+        else if (q.type === 'wordForm' || q.type === 'mcq' || q.type === 'fillBlank') {
+          promptText = q.sentence;
+        }
 
         wrong.push({
           questionId: q.id,
@@ -160,8 +172,8 @@ export function QuizPlayer({
         {questions.map((q, index) => {
           const user = answers[q.id] ?? '';
           const correct = getCorrectAnswer(q);
-          const isCorrect = submitted && normalize(user) === normalize(correct);
-          const isWrong = submitted && normalize(user) !== normalize(correct);
+          const isCorrect = submitted && isAnswerCorrect(q, user);
+          const isWrong = submitted && !isAnswerCorrect(q, user);
 
           return (
             <li
@@ -182,6 +194,17 @@ export function QuizPlayer({
                   </>
                 )}
                 {q.type === 'mcq' && q.sentence}
+                {q.type === 'fillBlank' && (
+                  <>
+                    {q.sentence}
+                    {q.hint ? (
+                      <>
+                        {' '}
+                        <em className="meta">({q.hint})</em>
+                      </>
+                    ) : null}
+                  </>
+                )}
               </p>
 
               {q.type === 'cu' && (
@@ -244,6 +267,20 @@ export function QuizPlayer({
                     </button>
                   ))}
                 </div>
+              )}
+
+              {q.type === 'fillBlank' && (
+                <label className="quiz-item__input">
+                  <span className="visually-hidden">Đáp án dạng từ</span>
+                  <input
+                    type="text"
+                    value={user}
+                    onChange={(e) => setAnswer(q.id, e.target.value)}
+                    disabled={submitted}
+                    placeholder="Nhập dạng từ đúng…"
+                    autoComplete="off"
+                  />
+                </label>
               )}
 
               {submitted && (

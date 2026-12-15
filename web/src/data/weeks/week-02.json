@@ -2,7 +2,7 @@
   "id": "week-02",
   "number": 2,
   "title": "Tuần 2",
-  "summary": "Buổi 3: động từ nối, tính từ & trạng từ · Buổi 4 chờ tài liệu.",
+  "summary": "Buổi 3: Adj/Adv + BTVN Form 25 câu · Buổi 4 chờ tài liệu.",
   "lessons": [
     {
       "id": "buoi-3",
@@ -11,7 +11,7 @@
       "topic": "BTVN khóa K3 · Động từ nối, tính từ và trạng từ + từ vựng thường gặp + Reading Part 5",
       "status": "ready",
       "slideUrl": "https://drive.google.com/file/d/19D6r-Y9UgylZnZjU54iluukY4oswABRX/view",
-      "homeworkNote": "Đã có slide buổi 3 (41 trang). Quiz / BTVN Form sẽ được thêm khi bạn gửi link sau giờ học.",
+      "homeworkNote": "BTVN Google Form · 25 câu (15 MCQ + 10 Word Form) · Hạn nộp 13h00 Thứ 4 16/12/2026. Làm trên web để xem giải thích; vẫn nộp Form lớp nếu giáo viên yêu cầu.",
       "goals": [
         "Hiểu động từ nối (linking verbs) và phân biệt với động từ hành động",
         "Chọn đúng tính từ sau linking verb; trạng từ bổ nghĩa động từ/tính từ",
@@ -73,7 +73,323 @@
           ]
         }
       ],
-      "exercises": []
+      "exercises": [
+        {
+          "id": "ex1-mcq",
+          "title": "Phần 1. Multiple Choice (15 câu)",
+          "instruction": "Chọn đáp án đúng nhất để hoàn thành câu (Adj / Adv / word form).",
+          "questions": [
+            {
+              "id": "b3-m1",
+              "type": "mcq",
+              "prompt": "MCQ",
+              "sentence": "The company is looking for a _____ marketing specialist to manage its international campaigns.",
+              "options": [
+                "qualify",
+                "qualified",
+                "qualification",
+                "qualifyingly"
+              ],
+              "answer": "qualified",
+              "explanation": "Trước danh từ marketing specialist cần tính từ → qualified."
+            },
+            {
+              "id": "b3-m2",
+              "type": "mcq",
+              "prompt": "MCQ",
+              "sentence": "All employees are expected to communicate with customers _____ and professionally.",
+              "options": [
+                "polite",
+                "politeness",
+                "politely",
+                "more polite"
+              ],
+              "answer": "politely",
+              "explanation": "Bổ nghĩa động từ communicate → trạng từ politely (song song với professionally)."
+            },
+            {
+              "id": "b3-m3",
+              "type": "mcq",
+              "prompt": "MCQ",
+              "sentence": "The new advertising strategy has been _____ successful in attracting younger customers.",
+              "options": [
+                "extreme",
+                "extremely",
+                "extremity",
+                "extremities"
+              ],
+              "answer": "extremely",
+              "explanation": "Bổ nghĩa tính từ successful → trạng từ extremely."
+            },
+            {
+              "id": "b3-m4",
+              "type": "mcq",
+              "prompt": "MCQ",
+              "sentence": "The manager reviewed the financial report _____ before submitting it to the director.",
+              "options": [
+                "careful",
+                "carefully",
+                "care",
+                "carefulness"
+              ],
+              "answer": "carefully",
+              "explanation": "Bổ nghĩa động từ reviewed → carefully."
+            },
+            {
+              "id": "b3-m5",
+              "type": "mcq",
+              "prompt": "MCQ",
+              "sentence": "The company recently introduced an _____ system for processing customer orders.",
+              "options": [
+                "automate",
+                "automation",
+                "automated",
+                "automatically"
+              ],
+              "answer": "automated",
+              "explanation": "an _____ system → tính từ trước danh từ: automated."
+            },
+            {
+              "id": "b3-m6",
+              "type": "mcq",
+              "prompt": "MCQ",
+              "sentence": "The training session was designed to help new employees work more _____.",
+              "options": [
+                "efficient",
+                "efficiency",
+                "efficiently",
+                "efficiencies"
+              ],
+              "answer": "efficiently",
+              "explanation": "work more _____ → trạng từ efficiently."
+            },
+            {
+              "id": "b3-m7",
+              "type": "mcq",
+              "prompt": "MCQ",
+              "sentence": "The marketing department is _____ responsible for developing promotional materials.",
+              "options": [
+                "primary",
+                "primarily",
+                "priority",
+                "prime"
+              ],
+              "answer": "primarily",
+              "explanation": "Bổ nghĩa tính từ responsible → primarily."
+            },
+            {
+              "id": "b3-m8",
+              "type": "mcq",
+              "prompt": "MCQ",
+              "sentence": "The company's customer service team has received _____ positive feedback from clients.",
+              "options": [
+                "numerous",
+                "notable",
+                "remarkably",
+                "remarkable"
+              ],
+              "answer": "remarkably",
+              "explanation": "_____ positive → trạng từ bổ nghĩa tính từ positive: remarkably positive feedback."
+            },
+            {
+              "id": "b3-m9",
+              "type": "mcq",
+              "prompt": "MCQ",
+              "sentence": "The instructions provided by the IT department were rather _____, so several employees requested further clarification.",
+              "options": [
+                "confusing",
+                "confused",
+                "confusingly",
+                "confusion"
+              ],
+              "answer": "confusing",
+              "explanation": "Sau were (linking) cần tính từ mô tả chủ ngữ instructions → confusing (gây khó hiểu)."
+            },
+            {
+              "id": "b3-m10",
+              "type": "mcq",
+              "prompt": "MCQ",
+              "sentence": "The new office equipment is expected to improve employees' productivity _____.",
+              "options": [
+                "significant",
+                "significance",
+                "significantly",
+                "signify"
+              ],
+              "answer": "significantly",
+              "explanation": "Bổ nghĩa động từ improve → significantly."
+            },
+            {
+              "id": "b3-m11",
+              "type": "mcq",
+              "prompt": "MCQ",
+              "sentence": "Applicants must have _____ experience in digital marketing to be considered for the position.",
+              "options": [
+                "relevant",
+                "relevance",
+                "relevantly",
+                "relevancy"
+              ],
+              "answer": "relevant",
+              "explanation": "_____ experience → tính từ trước danh từ: relevant."
+            },
+            {
+              "id": "b3-m12",
+              "type": "mcq",
+              "prompt": "MCQ",
+              "sentence": "The company has _____ expanded its operations into three additional markets.",
+              "options": [
+                "successful",
+                "success",
+                "successfully",
+                "succeeding"
+              ],
+              "answer": "successfully",
+              "explanation": "Bổ nghĩa động từ expanded → successfully."
+            },
+            {
+              "id": "b3-m13",
+              "type": "mcq",
+              "prompt": "MCQ",
+              "sentence": "The regional manager was _____ satisfied with the results of the latest sales campaign.",
+              "options": [
+                "complete",
+                "completely",
+                "completion",
+                "completing"
+              ],
+              "answer": "completely",
+              "explanation": "Bổ nghĩa tính từ satisfied → completely."
+            },
+            {
+              "id": "b3-m14",
+              "type": "mcq",
+              "prompt": "MCQ",
+              "sentence": "Employees should handle confidential documents _____ to prevent unauthorized access.",
+              "options": [
+                "secure",
+                "security",
+                "securely",
+                "securing"
+              ],
+              "answer": "securely",
+              "explanation": "Bổ nghĩa động từ handle → securely."
+            },
+            {
+              "id": "b3-m15",
+              "type": "mcq",
+              "prompt": "MCQ",
+              "sentence": "The supplier has become increasingly _____ due to its consistent delivery performance.",
+              "options": [
+                "reliability",
+                "reliable",
+                "reliably",
+                "rely"
+              ],
+              "answer": "reliable",
+              "explanation": "Sau become (linking verb) cần tính từ → reliable."
+            }
+          ]
+        },
+        {
+          "id": "ex2-wordform",
+          "title": "Phần 2. Word Form (10 câu)",
+          "instruction": "Cho dạng đúng của từ trong ngoặc (tính từ / trạng từ). Chỉ nhập dạng từ, không viết cả câu.",
+          "questions": [
+            {
+              "id": "b3-w1",
+              "type": "fillBlank",
+              "prompt": "Word form",
+              "hint": "RELY",
+              "sentence": "The company is seeking a __________ supplier that can guarantee consistent product quality.",
+              "answer": "reliable",
+              "explanation": "a _____ supplier → tính từ trước danh từ: reliable."
+            },
+            {
+              "id": "b3-w2",
+              "type": "fillBlank",
+              "prompt": "Word form",
+              "hint": "CLEAR",
+              "sentence": "The sales representative explained the new pricing policy __________ to all potential customers.",
+              "answer": "clearly",
+              "explanation": "Bổ nghĩa explained → trạng từ clearly."
+            },
+            {
+              "id": "b3-w3",
+              "type": "fillBlank",
+              "prompt": "Word form",
+              "hint": "STRATEGY",
+              "sentence": "The advertising campaign was __________ designed to attract international clients.",
+              "answer": "strategically",
+              "explanation": "Bổ nghĩa designed → strategically."
+            },
+            {
+              "id": "b3-w4",
+              "type": "fillBlank",
+              "prompt": "Word form",
+              "hint": "STRICT",
+              "sentence": "All employees must follow the safety regulations __________.",
+              "answer": "strictly",
+              "explanation": "Bổ nghĩa follow → strictly."
+            },
+            {
+              "id": "b3-w5",
+              "type": "fillBlank",
+              "prompt": "Word form",
+              "hint": "PARTICULAR",
+              "sentence": "The manager was __________ impressed by the candidate's presentation.",
+              "answer": "particularly",
+              "explanation": "Bổ nghĩa impressed → particularly."
+            },
+            {
+              "id": "b3-w6",
+              "type": "fillBlank",
+              "prompt": "Word form",
+              "hint": "EFFECT",
+              "sentence": "The company needs a more __________ approach to managing its financial resources.",
+              "answer": "effective",
+              "explanation": "a more _____ approach → tính từ: effective."
+            },
+            {
+              "id": "b3-w7",
+              "type": "fillBlank",
+              "prompt": "Word form",
+              "hint": "EFFICIENT",
+              "sentence": "The new software allows employees to process customer requests more __________.",
+              "answer": "efficiently",
+              "explanation": "process more _____ → trạng từ efficiently."
+            },
+            {
+              "id": "b3-w8",
+              "type": "fillBlank",
+              "prompt": "Word form",
+              "hint": "USE",
+              "sentence": "The marketing team received several __________ suggestions during the brainstorming session.",
+              "answer": "useful",
+              "explanation": "several _____ suggestions → tính từ useful."
+            },
+            {
+              "id": "b3-w9",
+              "type": "fillBlank",
+              "prompt": "Word form",
+              "hint": "PROFESSION",
+              "sentence": "The director expects all departments to complete their assigned tasks __________.",
+              "answer": "professionally",
+              "explanation": "Bổ nghĩa complete → professionally."
+            },
+            {
+              "id": "b3-w10",
+              "type": "fillBlank",
+              "prompt": "Word form",
+              "hint": "REMARK",
+              "sentence": "The company's latest product launch was __________ successful despite the limited advertising budget.",
+              "answer": "remarkably",
+              "explanation": "Bổ nghĩa successful → remarkably."
+            }
+          ]
+        }
+      ],
+      "homeworkUrl": "https://docs.google.com/forms/d/e/1FAIpQLSepbgcV6ZjyACRSWHavj7ekoCEVHoLGkHaz0y3ccd6ofvJVBA/viewform"
     },
     {
       "id": "buoi-4",
