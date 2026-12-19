@@ -1,8 +1,7 @@
-import { HashRouter, Route, Routes } from 'react-router-dom';
+import { HashRouter, Navigate, Route, Routes } from 'react-router-dom';
 import { Layout } from './components/Layout';
 import { HomePage } from './pages/HomePage';
-import { WeeksPage } from './pages/WeeksPage';
-import { WeekPage } from './pages/WeekPage';
+import { LessonsPage } from './pages/LessonsPage';
 import { LessonPage } from './pages/LessonPage';
 import { QuizPage } from './pages/QuizPage';
 import { ProgressPage } from './pages/ProgressPage';
@@ -24,8 +23,11 @@ export default function App() {
           <Route path="vocab" element={<VocabPage />} />
           <Route path="practice" element={<PracticePage />} />
           <Route path="practice/:drillId" element={<PracticeDrillPage />} />
-          <Route path="weeks" element={<WeeksPage />} />
-          <Route path="week/:weekId" element={<WeekPage />} />
+          <Route path="lessons" element={<LessonsPage />} />
+          <Route path="lesson/:lessonId" element={<LessonPage />} />
+          <Route path="lesson/:lessonId/quiz/:exerciseId" element={<QuizPage />} />
+          <Route path="weeks" element={<Navigate to="/lessons" replace />} />
+          <Route path="week/:weekId" element={<Navigate to="/lessons" replace />} />
           <Route path="week/:weekId/lesson/:lessonId" element={<LessonPage />} />
           <Route
             path="week/:weekId/lesson/:lessonId/quiz/:exerciseId"

@@ -2,6 +2,7 @@ import { Link } from 'react-router-dom';
 import { LEARN_TIPS } from '../data/tips';
 import { EXTRA_DRILLS } from '../data/extra-drills';
 import { VOCAB_BANK } from '../data/vocab';
+import { SUPPLEMENTAL_RESOURCES } from '../data/resources';
 
 export function LearnPage() {
   return (
@@ -39,10 +40,40 @@ export function LearnPage() {
             Làm BTVN buổi học trước → flashcard 10 từ → 1 bộ luyện mở rộng → xem lại lỗi sai trước khi
             ngủ.
           </p>
-          <Link className="btn btn--primary" to="/week/week-01">
-            Về tuần học
+          <Link className="btn btn--primary" to="/lessons">
+            Xem các buổi học
           </Link>
         </div>
+      </section>
+
+      <section className="panel">
+        <h2>Nội dung bổ sung bài học</h2>
+        <p className="panel__hint">
+          Tài liệu từ vựng theo chủ đề và flashcard ôn tập bổ sung cho khóa TOEIC 0–350.
+        </p>
+        <ul className="exercise-list">
+          {SUPPLEMENTAL_RESOURCES.map((res) => (
+            <li key={res.id} className="exercise-list__item">
+              <div>
+                <h3>{res.title}</h3>
+                <p>{res.description}</p>
+                {res.topics && (
+                  <p className="meta">
+                    {res.topics.length} chủ đề: {res.topics.join(' · ')}
+                  </p>
+                )}
+              </div>
+              <a
+                className="btn btn--ghost"
+                href={res.url}
+                target="_blank"
+                rel="noreferrer"
+              >
+                {res.actionLabel}
+              </a>
+            </li>
+          ))}
+        </ul>
       </section>
 
       {LEARN_TIPS.map((section) => (

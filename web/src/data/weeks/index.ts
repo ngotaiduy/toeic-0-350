@@ -23,6 +23,21 @@ export function getLesson(weekId: string, lessonId: string): LessonData | undefi
   return getWeek(weekId)?.lessons.find((l) => l.id === lessonId);
 }
 
+export interface LessonEntry {
+  weekId: string;
+  lesson: LessonData;
+}
+
+export function getAllLessons(): LessonEntry[] {
+  return WEEKS.flatMap((week) =>
+    week.lessons.map((lesson) => ({ weekId: week.id, lesson })),
+  );
+}
+
+export function getLessonById(lessonId: string): LessonEntry | undefined {
+  return getAllLessons().find((entry) => entry.lesson.id === lessonId);
+}
+
 /** Prefer the latest ready lesson across the course; fall back to first lesson of week 1. */
 export function getReadyLesson(week?: WeekData): LessonData | undefined {
   const scope = week ? [week] : WEEKS;

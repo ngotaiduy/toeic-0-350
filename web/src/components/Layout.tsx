@@ -5,7 +5,7 @@ const links = [
   { to: '/learn', label: 'Học thêm' },
   { to: '/vocab', label: 'Từ vựng' },
   { to: '/practice', label: 'Luyện thêm' },
-  { to: '/weeks', label: 'Các tuần' },
+  { to: '/lessons', label: 'Các buổi' },
   { to: '/progress', label: 'Tiến độ' },
   { to: '/wrong', label: 'Lỗi sai' },
   { to: '/part5', label: 'Part 5' },

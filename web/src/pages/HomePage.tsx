@@ -1,13 +1,15 @@
 import { Link } from 'react-router-dom';
-import { WEEKS, getActiveWeek, getReadyLesson } from '../data/weeks';
+import { getAllLessons, getReadyLesson } from '../data/weeks';
+import { SUPPLEMENTAL_RESOURCES } from '../data/resources';
 import { WEEKLY_ROUTINE, WEEK1_CHECKLIST } from '../data/routine';
 import { loadProgress, toggleChecklist } from '../lib/progress';
 import { useState } from 'react';
 
 export function HomePage() {
   const [progress, setProgress] = useState(loadProgress);
-  const week = getActiveWeek();
-  const readyLesson = getReadyLesson(week);
+  const allLessons = getAllLessons();
+  const readyLesson = getReadyLesson();
+  const readyLessons = allLessons.filter((e) => e.lesson.status === 'ready');
 
   function onToggle(id: string) {
     setProgress(toggleChecklist(id));
@@ -33,10 +35,7 @@ export function HomePage() {
             Từ vựng
           </Link>
           {readyLesson && (
-            <Link
-              className="btn btn--ghost"
-              to={`/week/${week.id}/lesson/${readyLesson.id}`}
-            >
+            <Link className="btn btn--ghost" to={`/lesson/${readyLesson.id}`}>
               BTVN {readyLesson.title}
             </Link>
           )}
@@ -86,27 +85,30 @@ export function HomePage() {
 
       <section className="panel panel--split">
         <div>
-          <h2>Lộ trình 12 buổi</h2>
+          <h2>Lộ trình {allLessons.length} buổi</h2>
           <p>
-            Đang học <strong>{week.title}</strong> — {week.summary}
+            Đã mở <strong>{readyLessons.length}/{allLessons.length} buổi</strong> — bấm vào từng buổi
+            để xem slide, lý thuyết và làm BTVN.
           </p>
           <ul className="goal-list">
-            {WEEKS.map((w) => {
-              const ready = w.lessons.filter((l) => l.status === 'ready').length;
-              return (
-                <li key={w.id}>
-                  <Link to={`/week/${w.id}`}>
-                    {w.title}: {ready}/{w.lessons.length} buổi đã mở
-                  </Link>
-                </li>
-              );
-            })}
+            {readyLessons.map(({ lesson }) => (
+              <li key={lesson.id}>
+                <Link to={`/lesson/${lesson.id}`}>{lesson.title}</Link>
+              </li>
+            ))}
           </ul>
-          <Link to="/weeks">Xem tất cả tuần →</Link>
+          <Link to="/lessons">Xem tất cả {allLessons.length} buổi →</Link>
         </div>
         <div>
-          <h2>Mở rộng</h2>
+          <h2>Nội dung bổ sung</h2>
           <ul className="link-list">
+            {SUPPLEMENTAL_RESOURCES.map((res) => (
+              <li key={res.id}>
+                <a href={res.url} target="_blank" rel="noreferrer">
+                  {res.title} ↗
+                </a>
+              </li>
+            ))}
             <li>
               <Link to="/vocab">Flashcard từ mới</Link>
             </li>

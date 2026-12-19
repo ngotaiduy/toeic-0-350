@@ -1,27 +1,27 @@
 import { Link, useParams } from 'react-router-dom';
-import { getLesson, getWeek } from '../data/weeks';
+import { getLessonById } from '../data/weeks';
 import { getBestScore } from '../lib/progress';
 
 export function LessonPage() {
-  const { weekId = '', lessonId = '' } = useParams();
-  const week = getWeek(weekId);
-  const lesson = getLesson(weekId, lessonId);
+  const { lessonId = '' } = useParams();
+  const entry = getLessonById(lessonId);
 
-  if (!week || !lesson) {
+  if (!entry) {
     return (
       <div className="page">
         <h1>Không tìm thấy buổi học</h1>
-        <Link to="/">Về trang chủ</Link>
+        <Link to="/lessons">← Quay lại danh sách buổi học</Link>
       </div>
     );
   }
 
+  const { weekId, lesson } = entry;
   const upcoming = lesson.status === 'upcoming';
 
   return (
     <div className="page week">
       <p className="eyebrow">
-        <Link to={`/week/${week.id}`}>← {week.title}</Link> · Buổi {lesson.number}
+        <Link to="/lessons">← Các buổi học</Link> · Buổi {lesson.number}
       </p>
       <h1>{lesson.title}</h1>
       <p className="lede">{lesson.topic}</p>
@@ -93,7 +93,7 @@ export function LessonPage() {
         ) : (
           <ul className="exercise-list">
             {lesson.exercises.map((ex) => {
-              const best = getBestScore(week.id, lesson.id, ex.id);
+              const best = getBestScore(weekId, lesson.id, ex.id);
               return (
                 <li key={ex.id} className="exercise-list__item">
                   <div>
@@ -108,7 +108,7 @@ export function LessonPage() {
                   </div>
                   <Link
                     className="btn btn--primary"
-                    to={`/week/${week.id}/lesson/${lesson.id}/quiz/${ex.id}`}
+                    to={`/lesson/${lesson.id}/quiz/${ex.id}`}
                   >
                     Làm quiz
                   </Link>

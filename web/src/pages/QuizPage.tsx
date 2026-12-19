@@ -1,31 +1,32 @@
 import { Link, useParams } from 'react-router-dom';
-import { getLesson, getWeek } from '../data/weeks';
+import { getLessonById } from '../data/weeks';
 import { QuizPlayer } from '../components/QuizPlayer';
 
 export function QuizPage() {
-  const { weekId = '', lessonId = '', exerciseId = '' } = useParams();
-  const week = getWeek(weekId);
-  const lesson = getLesson(weekId, lessonId);
-  const exercise = lesson?.exercises.find((e) => e.id === exerciseId);
+  const { lessonId = '', exerciseId = '' } = useParams();
+  const entry = getLessonById(lessonId);
+  const exercise = entry?.lesson.exercises.find((e) => e.id === exerciseId);
 
-  if (!week || !lesson || !exercise) {
+  if (!entry || !exercise) {
     return (
       <div className="page">
         <h1>Không tìm thấy bài tập</h1>
-        <Link to="/">Về trang chủ</Link>
+        <Link to="/lessons">← Quay lại danh sách buổi học</Link>
       </div>
     );
   }
 
+  const { weekId, lesson } = entry;
+
   return (
     <div className="page">
       <p className="eyebrow">
-        <Link to={`/week/${week.id}/lesson/${lesson.id}`}>
+        <Link to={`/lesson/${lesson.id}`}>
           ← {lesson.title} · BTVN
         </Link>
       </p>
       <QuizPlayer
-        weekId={week.id}
+        weekId={weekId}
         lessonId={lesson.id}
         exerciseId={exercise.id}
         title={exercise.title}

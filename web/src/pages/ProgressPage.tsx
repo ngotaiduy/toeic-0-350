@@ -59,7 +59,7 @@ export function ProgressPage() {
           .map((lesson) => (
             <section className="panel" key={`${week.id}-${lesson.id}`}>
               <h2>
-                {week.title} · {lesson.title}
+                <Link to={`/lesson/${lesson.id}`}>{lesson.title}</Link>
               </h2>
               {lesson.exercises.length === 0 ? (
                 <p className="panel__hint">Chưa có bài tập. Gửi BTVN sau buổi học để mở khóa.</p>
@@ -85,7 +85,7 @@ export function ProgressPage() {
                             'Chưa làm'
                           )}
                         </span>
-                        <Link to={`/week/${week.id}/lesson/${lesson.id}/quiz/${ex.id}`}>
+                        <Link to={`/lesson/${lesson.id}/quiz/${ex.id}`}>
                           Làm
                         </Link>
                       </li>
@@ -98,16 +98,14 @@ export function ProgressPage() {
       )}
 
       <section className="panel">
-        <h2>Buổi chờ mở (3→12)</h2>
+        <h2>Buổi chờ mở</h2>
         <ul className="goal-list">
           {WEEKS.flatMap((week) =>
             week.lessons
               .filter((l) => l.status === 'upcoming')
               .map((l) => (
                 <li key={`${week.id}-${l.id}`}>
-                  <Link to={`/week/${week.id}/lesson/${l.id}`}>
-                    {week.title} · {l.title}
-                  </Link>
+                  <Link to={`/lesson/${l.id}`}>{l.title}</Link>
                 </li>
               )),
           )}
