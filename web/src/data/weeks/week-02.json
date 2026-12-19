@@ -2,7 +2,7 @@
   "id": "week-02",
   "number": 2,
   "title": "Tuần 2",
-  "summary": "Buổi 3: Adj/Adv + BTVN Form 25 câu · Buổi 4 chờ tài liệu.",
+  "summary": "Buổi 3: Adj/Adv + BTVN Form 25 câu · Buổi 4: hòa hợp chủ ngữ–động từ + BTVN Form 30 câu.",
   "lessons": [
     {
       "id": "buoi-3",
@@ -394,23 +394,298 @@
     {
       "id": "buoi-4",
       "number": 4,
-      "title": "Buổi 4",
-      "topic": "Chờ slide / BTVN buổi 4",
-      "status": "upcoming",
+      "title": "Buổi 4: Hòa hợp chủ ngữ–động từ & từ loại",
+      "topic": "BTVN khóa K3 · Subject-verb agreement, linking verbs, từ loại Part 5 + Listening Part 1",
+      "status": "ready",
+      "slideUrl": "https://drive.google.com/file/d/1VDYBe12VBWEHC9Jx-tm2pgc2o9OM-InT/view",
+      "homeworkUrl": "https://docs.google.com/forms/d/e/1FAIpQLSegklU_8nshtNssa7eHGCsyCW1G1cdFwTYH-VodlZt9WHnHqw/viewform",
+      "homeworkNote": "BTVN Google Form · Tổng 30 điểm · Hạn nộp 13h00 Chủ nhật 20/12/2026. Web có 25 câu (Phần 1–3) để ôn và xem giải thích; Phần 4 (nghe chọn tranh) làm trên Form vì web chưa có file nghe.",
       "goals": [
-        "Hoàn thành buổi trước trước khi học buổi 4",
-        "Sau buổi 4: gửi link slide + Google Form/Doc BTVN để cập nhật lên web"
+        "Chia động từ đúng theo chủ ngữ, kể cả khi có along with, together with, neither…nor, each of",
+        "Phân biệt a number of (số nhiều) và the number of (số ít)",
+        "Chọn tính từ hoặc trạng từ đúng sau linking verb và sau động từ thường",
+        "Nhận biết từ vựng thiết bị văn phòng và luyện Listening Part 1 + Reading Part 5"
       ],
       "theory": [
         {
-          "title": "Chưa có nội dung",
+          "title": "Nội dung buổi 4 (theo slide)",
           "points": [
-            "Buổi 4 sẽ được thêm ngay khi bạn gửi slide / BTVN.",
-            "Cấu trúc: lý thuyết ngắn + quiz giống buổi 1–2."
+            "Chữa BTVN buổi 3",
+            "Phần 1 — Ngữ pháp: Cấu trúc câu, hòa hợp chủ ngữ – động từ, chủ ngữ giả There/It",
+            "Phần 2 — Từ vựng: Thiết bị văn phòng",
+            "Phần 3 — Thực hành: Listening Part 1 & Reading Part 5",
+            "Slide đầy đủ: Drive link trên trang buổi học"
+          ]
+        },
+        {
+          "title": "Hòa hợp chủ ngữ – động từ: nguyên tắc chính",
+          "points": [
+            "Chủ ngữ số ít → động từ số ít: The list … is; Every department … has; Each of the new employees … is.",
+            "Chủ ngữ số nhiều → động từ số nhiều: The sales representatives … attend.",
+            "Cụm along with / together with / as well as không làm đổi số của chủ ngữ chính: The manager, along with two employees, IS attending.",
+            "Neither … nor / either … or: động từ hòa hợp với chủ ngữ đứng gần nó nhất: Neither the manager nor the employees KNOW…",
+            "A number of + danh từ số nhiều → động từ số nhiều. The number of + danh từ số nhiều → động từ số ít.",
+            "Chủ ngữ không đếm được hoặc số ít → động từ số ít: The equipment … IS regularly inspected."
+          ]
+        },
+        {
+          "title": "Linking verbs & từ loại (ôn buổi 3)",
+          "points": [
+            "Sau linking verb (seem, look, smell, become, remain) dùng tính từ: seem satisfied, smells pleasant, remained stable.",
+            "Sau động từ thường dùng trạng từ: operates smoothly, submit … completely and accurately.",
+            "Trước danh từ dùng tính từ: a stunning view, a newly issued receipt.",
+            "Nhớ: look at + sb/sth là động từ thường, nên sau đó dùng trạng từ: looked carefully at…"
           ]
         }
       ],
-      "exercises": []
+      "exercises": [
+        {
+          "id": "ex1-mcq",
+          "title": "Phần 1. Multiple Choice (15 câu)",
+          "instruction": "Chọn đáp án đúng nhất để hoàn thành câu (theo đề BTVN Form, Phần 1).",
+          "questions": [
+            {
+              "id": "b4-m1",
+              "type": "mcq",
+              "prompt": "MCQ",
+              "sentence": "The new customer service representatives seem _____ with the company's training program.",
+              "options": ["satisfy", "satisfied", "satisfactorily", "satisfaction"],
+              "answer": "satisfied",
+              "explanation": "Sau linking verb seem cần tính từ mô tả chủ ngữ → satisfied (hài lòng)."
+            },
+            {
+              "id": "b4-m2",
+              "type": "mcq",
+              "prompt": "MCQ",
+              "sentence": "The marketing manager, along with two senior employees, _____ attending the annual business conference.",
+              "options": ["are", "have", "is", "were"],
+              "answer": "is",
+              "explanation": "Chủ ngữ chính là manager (số ít). Cụm along with không làm đổi số → is."
+            },
+            {
+              "id": "b4-m3",
+              "type": "mcq",
+              "prompt": "MCQ",
+              "sentence": "Due to the recent changes in management, the company's organizational structure has become increasingly _____.",
+              "options": ["complexity", "complicate", "complicated", "complicatedly"],
+              "answer": "complicated",
+              "explanation": "become là linking verb, trạng từ increasingly bổ nghĩa cho tính từ → complicated."
+            },
+            {
+              "id": "b4-m4",
+              "type": "mcq",
+              "prompt": "MCQ",
+              "sentence": "All employees must submit their monthly performance reports _____ and accurately.",
+              "options": ["complete", "completely", "completion", "completing"],
+              "answer": "completely",
+              "explanation": "Bổ nghĩa động từ submit, song song với trạng từ accurately → completely."
+            },
+            {
+              "id": "b4-m5",
+              "type": "mcq",
+              "prompt": "MCQ",
+              "sentence": "Each of the new employees _____ required to attend an orientation session next Monday.",
+              "options": ["are", "is", "have", "were"],
+              "answer": "is",
+              "explanation": "Each of + danh từ số nhiều vẫn đi với động từ số ít → is."
+            },
+            {
+              "id": "b4-m6",
+              "type": "mcq",
+              "prompt": "MCQ",
+              "sentence": "The hotel lobby smells _____ after the cleaning staff finishes their work.",
+              "options": ["pleasantly", "pleasure", "pleasant", "please"],
+              "answer": "pleasant",
+              "explanation": "smell là linking verb → sau đó dùng tính từ pleasant."
+            },
+            {
+              "id": "b4-m7",
+              "type": "mcq",
+              "prompt": "MCQ",
+              "sentence": "The company has introduced several new policies to improve employee _____.",
+              "options": ["productive", "productively", "productivity", "produce"],
+              "answer": "productivity",
+              "explanation": "employee là danh từ bổ nghĩa, cần một danh từ sau nó → productivity (năng suất)."
+            },
+            {
+              "id": "b4-m8",
+              "type": "mcq",
+              "prompt": "MCQ",
+              "sentence": "Neither the sales manager nor the customer service representatives _____ available to handle the complaint yesterday.",
+              "options": ["was", "is", "has been", "were"],
+              "answer": "were",
+              "explanation": "Neither…nor: động từ hòa hợp với chủ ngữ gần nhất (representatives, số nhiều) → were."
+            },
+            {
+              "id": "b4-m9",
+              "type": "mcq",
+              "prompt": "MCQ",
+              "sentence": "The number of online orders _____ significantly since the company launched its latest advertising campaign.",
+              "options": ["have increased", "has increased", "increase", "are increasing"],
+              "answer": "has increased",
+              "explanation": "The number of + N: chủ ngữ là number (số ít). since + mốc thời gian → hiện tại hoàn thành: has increased."
+            },
+            {
+              "id": "b4-m10",
+              "type": "mcq",
+              "prompt": "MCQ",
+              "sentence": "The newly installed computer system operates _____, allowing employees to process orders more efficiently.",
+              "options": ["smooth", "smoothly", "smoothness", "smoothing"],
+              "answer": "smoothly",
+              "explanation": "Bổ nghĩa động từ operates → trạng từ smoothly."
+            },
+            {
+              "id": "b4-m11",
+              "type": "mcq",
+              "prompt": "MCQ",
+              "sentence": "The company's financial performance remained _____ despite the challenging market conditions.",
+              "options": ["stability", "stabilize", "stable", "stably"],
+              "answer": "stable",
+              "explanation": "remain là linking verb → tính từ stable (ổn định)."
+            },
+            {
+              "id": "b4-m12",
+              "type": "mcq",
+              "prompt": "MCQ",
+              "sentence": "A number of customers _____ complained about the delayed delivery of their orders.",
+              "options": ["has", "is", "have", "was"],
+              "answer": "have",
+              "explanation": "A number of + danh từ số nhiều → động từ số nhiều: have complained."
+            },
+            {
+              "id": "b4-m13",
+              "type": "mcq",
+              "prompt": "MCQ",
+              "sentence": "The report prepared by the accounting department _____ several important financial details.",
+              "options": ["contain", "contains", "containing", "are containing"],
+              "answer": "contains",
+              "explanation": "Chủ ngữ chính là report (số ít), thì hiện tại đơn → contains. Cụm prepared by… chỉ bổ nghĩa."
+            },
+            {
+              "id": "b4-m14",
+              "type": "mcq",
+              "prompt": "MCQ",
+              "sentence": "The supervisor looked _____ at the employee's proposal before making a final decision.",
+              "options": ["careful", "carefully", "care", "carefulness"],
+              "answer": "carefully",
+              "explanation": "look at (nhìn) là động từ thường, nên cần trạng từ bổ nghĩa → carefully."
+            },
+            {
+              "id": "b4-m15",
+              "type": "mcq",
+              "prompt": "MCQ",
+              "sentence": "The equipment used in the company's production facilities _____ regularly inspected by technicians.",
+              "options": ["are", "have", "is", "were"],
+              "answer": "is",
+              "explanation": "Chủ ngữ chính là equipment (không đếm được, số ít). Cụm used in… chỉ bổ nghĩa → is."
+            }
+          ]
+        },
+        {
+          "id": "ex2-verbform",
+          "title": "Phần 2. Verb Forms – Subject-Verb Agreement (5 câu)",
+          "instruction": "Chia động từ trong ngoặc ở dạng đúng. Viết thường, không thừa dấu cách.",
+          "questions": [
+            {
+              "id": "b4-v1",
+              "type": "fillBlank",
+              "prompt": "Verb form",
+              "hint": "BE",
+              "sentence": "The list of approved suppliers __________ available on the company's internal website.",
+              "answer": "is",
+              "explanation": "Chủ ngữ chính là list (số ít) → is. Cụm of approved suppliers không quyết định số."
+            },
+            {
+              "id": "b4-v2",
+              "type": "fillBlank",
+              "prompt": "Verb form",
+              "hint": "HAVE",
+              "sentence": "Every department in the organization __________ its own annual budget.",
+              "answer": "has",
+              "explanation": "Every + danh từ số ít → động từ số ít: has."
+            },
+            {
+              "id": "b4-v3",
+              "type": "fillBlank",
+              "prompt": "Verb form",
+              "hint": "ATTEND",
+              "sentence": "The sales representatives, together with their supervisor, __________ a training session every Friday.",
+              "answer": "attend",
+              "explanation": "Chủ ngữ chính là representatives (số nhiều). Cụm together with không đổi số → attend."
+            },
+            {
+              "id": "b4-v4",
+              "type": "fillBlank",
+              "prompt": "Verb form",
+              "hint": "KNOW",
+              "sentence": "Neither the manager nor the employees __________ about the scheduled maintenance.",
+              "answer": "know",
+              "explanation": "Neither…nor: hòa hợp với employees (số nhiều) → know."
+            },
+            {
+              "id": "b4-v5",
+              "type": "fillBlank",
+              "prompt": "Verb form",
+              "hint": "DEPEND",
+              "sentence": "The quality of the products __________ on the materials used during manufacturing.",
+              "answer": "depends",
+              "explanation": "Chủ ngữ chính là quality (số ít) → depends."
+            }
+          ]
+        },
+        {
+          "id": "ex3-mcq",
+          "title": "Phần 3. Multiple Choice (5 câu)",
+          "instruction": "Chọn đáp án đúng nhất để hoàn thành câu.",
+          "questions": [
+            {
+              "id": "b4-p1",
+              "type": "mcq",
+              "prompt": "MCQ",
+              "sentence": "Should the customer believe that the proposed color scheme is not _____, the interior designer can make adjustments.",
+              "options": ["attract", "attractive", "attracted", "attractively"],
+              "answer": "attractive",
+              "explanation": "is not + tính từ → attractive. (Should + S + V là câu điều kiện đảo ngữ.)"
+            },
+            {
+              "id": "b4-p2",
+              "type": "mcq",
+              "prompt": "MCQ",
+              "sentence": "In case you have problems with the device in the future, you should retain your newly _____ receipt.",
+              "options": ["expressed", "predicted", "issued", "approached"],
+              "answer": "issued",
+              "explanation": "newly issued receipt = biên lai vừa được cấp. Dạng quá khứ phân từ issued bổ nghĩa cho receipt."
+            },
+            {
+              "id": "b4-p3",
+              "type": "mcq",
+              "prompt": "MCQ",
+              "sentence": "Those giving demonstrations at the department store _____ explained the product's features and benefits.",
+              "options": ["enthusiasm", "enthusiast", "enthusiastically", "enthusiastic"],
+              "answer": "enthusiastically",
+              "explanation": "Bổ nghĩa động từ explained → trạng từ enthusiastically."
+            },
+            {
+              "id": "b4-p4",
+              "type": "mcq",
+              "prompt": "MCQ",
+              "sentence": "The balconies connected to the rooms at the Orwell Hotel provide a _____ view of a private beach.",
+              "options": ["stunningly", "stuns", "stunning", "stunned"],
+              "answer": "stunning",
+              "explanation": "Đứng trước danh từ view → tính từ stunning (tuyệt đẹp)."
+            },
+            {
+              "id": "b4-p5",
+              "type": "mcq",
+              "prompt": "MCQ",
+              "sentence": "Because of her hearing disability, Ms. Frasier will be _____ by a sign language expert so she can participate in the meeting.",
+              "options": ["convinced", "anticipated", "accompanied", "cautioned"],
+              "answer": "accompanied",
+              "explanation": "be accompanied by = được đi cùng, hỗ trợ bởi. Ngữ cảnh: chuyên gia ngôn ngữ ký hiệu hỗ trợ cuộc họp."
+            }
+          ]
+        }
+      ]
     }
   ]
 }

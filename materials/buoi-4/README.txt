@@ -1,6 +1,5 @@
-﻿Buoi 4 - cho noi dung o day (export Google Doc / Form) hoac gui link sau gio hoc.
-
-Slide: (chua co)
-BTVN: (chua co)
-
-Web se mo khoa week-02 / lesson buoi-4 khi co BTVN.
+﻿BTVN Buoi 4 - Google Form
+URL: https://docs.google.com/forms/d/e/1FAIpQLSegklU_8nshtNssa7eHGCsyCW1G1cdFwTYH-VodlZt9WHnHqw/viewform
+Tong: 30 diem · Han: 13h00 Chu nhat 20/12/2026
+Slide: https://drive.google.com/file/d/1VDYBe12VBWEHC9Jx-tm2pgc2o9OM-InT/view
+Web: /#/week/week-02/lesson/buoi-4
