@@ -2,28 +2,441 @@
   "id": "week-03",
   "number": 3,
   "title": "Tuần 3",
-  "summary": "Buổi 5–6 · chờ slide / BTVN trên lớp.",
+  "summary": "Buổi 5: thì hiện tại đơn + đại từ + BTVN Form 30 điểm · Buổi 6 · chờ slide / BTVN trên lớp.",
   "lessons": [
     {
       "id": "buoi-5",
       "number": 5,
-      "title": "Buổi 5",
-      "topic": "Chờ slide / BTVN buổi 5",
-      "status": "upcoming",
+      "title": "Buổi 5: Thì hiện tại đơn & đại từ",
+      "topic": "BTVN khóa K3 · Simple present, pronouns, từ vựng lịch trình & liên lạc nội bộ + Reading Part 5",
+      "status": "ready",
+      "slideUrl": "https://drive.google.com/file/d/1nyBDLEwMP-KaApnTOuMNx2H-aZIElLMI/view",
+      "homeworkUrl": "https://docs.google.com/forms/d/e/1FAIpQLSfVbStIUibjpHcMpO603P1r8_plFI7S6Wnfq11AWR6OyOYOvQ/viewform",
+      "homeworkNote": "BTVN Google Form · Tổng 30 điểm · Hạn nộp 13h00 Chủ nhật 27/12/2026. Web có 25 câu (Phần 1–3) để ôn và xem giải thích; Phần 4 (Listening) làm trên Form vì web chưa có file nghe.",
       "goals": [
-        "Hoàn thành buổi trước trước khi học buổi 5",
-        "Sau buổi 5: gửi link slide + Google Form/Doc BTVN để cập nhật lên web"
+        "Chia đúng thì hiện tại đơn: he/she/it và danh từ số ít thêm -s/-es",
+        "Chọn đúng đại từ nhân xưng, sở hữu, phản thân theo vị trí trong câu",
+        "Dùng đại từ bất định someone / anyone / everyone / no one và something / anything",
+        "Nhận từ vựng lịch trình và liên lạc nội bộ; luyện Reading Part 5"
       ],
       "theory": [
         {
-          "title": "Chưa có nội dung",
+          "title": "Nội dung buổi 5 (theo slide)",
           "points": [
-            "Buổi 5 sẽ được thêm ngay khi bạn gửi slide / BTVN.",
-            "Cấu trúc: lý thuyết ngắn + quiz giống buổi 1–2."
+            "Phần 1 — Chữa BTVN buổi 4",
+            "Phần 2 — Ngữ pháp: Thì hiện tại đơn và đại từ",
+            "Phần 3 — Từ vựng: Lịch trình và liên lạc nội bộ",
+            "Phần 4 — Reading Part 5",
+            "Slide đầy đủ: Drive link trên trang buổi học"
+          ]
+        },
+        {
+          "title": "Thì hiện tại đơn (Simple Present)",
+          "points": [
+            "Dùng để diễn tả thói quen, sự thật hiển nhiên, và lịch trình cố định: I usually have lunch at the office. Water boils at 100°C. The train leaves at 8:30 a.m.",
+            "Khẳng định — to be: S + am/is/are + N/Adj. Động từ thường: I/You/We/They + V; He/She/It + V-s/es.",
+            "Phủ định: S + am/is/are + not; S + do/does + not + V nguyên thể. He doesn't work on Sundays.",
+            "Nghi vấn Yes/No: Am/Is/Are + S? Do/Does + S + V? Does the hotel offer free Wi-Fi?",
+            "Câu hỏi Wh-: Wh- + am/is/are + S? Wh- + do/does + S + V? What time does the shuttle leave?",
+            "Dấu hiệu: always, usually, often, sometimes, rarely, never; once/twice a week; every day / daily, weekly, monthly."
+          ]
+        },
+        {
+          "title": "Đại từ nhân xưng & phản thân",
+          "points": [
+            "Chủ ngữ: I, you, we, they, he, she, it. Tân ngữ: me, you, us, them, him, her, it.",
+            "Sai: Her works in the HR department. Đúng: She works in the HR department.",
+            "Đại từ phản thân: myself, yourself, himself, herself, itself, ourselves, yourselves, themselves.",
+            "Dùng khi chủ ngữ và tân ngữ cùng một người: The employees introduced themselves to the new manager.",
+            "Dùng để nhấn mạnh: I myself am responsible for the mistake. Customers may park the vehicles themselves."
+          ]
+        },
+        {
+          "title": "Đại từ sở hữu & chỉ định",
+          "points": [
+            "Tính từ sở hữu đứng trước danh từ: my, your, his, her, its, our, their — This is my room key.",
+            "Đại từ sở hữu đứng một mình: mine, yours, his, hers, ours, theirs — This room key is mine. It is hers.",
+            "Không có dạng its (của nó) đứng một mình; dùng yours / hers / theirs.",
+            "Chỉ định: this / these (gần), that / those (xa)."
+          ]
+        },
+        {
+          "title": "Đại từ bất định",
+          "points": [
+            "some-: someone / somebody, something, somewhere — câu khẳng định, lời mời, đề nghị.",
+            "any-: anyone / anybody, anything, anywhere — câu phủ định, nghi vấn, hoặc “bất kỳ”.",
+            "no-: no one / nobody, nothing, nowhere — đã mang nghĩa phủ định, không dùng thêm not: Nobody came.",
+            "every-: everyone / everybody, everything, everywhere — Everyone needs to sign in at the lobby.",
+            "Đại từ bất định đi với động từ số ít: Everyone is here. Everyone needs to follow the regulations."
+          ]
+        },
+        {
+          "title": "Từ vựng: lịch trình và liên lạc nội bộ",
+          "points": [
+            "Danh từ: appointment (cuộc hẹn), notification (thông báo gửi tới ai), confirmation (sự xác nhận), inquiry (sự hỏi thông tin), announcement (thông báo công khai).",
+            "Động từ: inform (thông báo), remind (nhắc nhở), arrange (sắp xếp), postpone (hoãn lại), reschedule (dời lịch, lên lịch lại).",
+            "Tính từ: upcoming (sắp tới), urgent (khẩn cấp), tentative (tạm thời, chưa chính thức), punctual (đúng giờ), confidential (bảo mật, tuyệt mật)."
           ]
         }
       ],
-      "exercises": []
+      "exercises": [
+        {
+          "id": "ex1-mcq",
+          "title": "Phần 1. Multiple Choice (10 câu)",
+          "instruction": "Chọn đáp án đúng nhất để hoàn thành câu (theo đề BTVN Form, Phần 1).",
+          "questions": [
+            {
+              "id": "b5-m1",
+              "type": "mcq",
+              "prompt": "MCQ",
+              "sentence": "The accounting department ______ financial reports at the end of each month.",
+              "options": ["prepare", "prepares", "preparing", "are prepare"],
+              "answer": "prepares",
+              "explanation": "Chủ ngữ department là số ít; thì hiện tại đơn → prepares. Dấu hiệu: at the end of each month."
+            },
+            {
+              "id": "b5-m2",
+              "type": "mcq",
+              "prompt": "MCQ",
+              "sentence": "Mr. Wilson is our new director. ______ is responsible for managing the sales team.",
+              "options": ["Him", "His", "He", "Himself"],
+              "answer": "He",
+              "explanation": "Cần đại từ nhân xưng làm chủ ngữ → He. Him = tân ngữ; His = sở hữu."
+            },
+            {
+              "id": "b5-m3",
+              "type": "mcq",
+              "prompt": "MCQ",
+              "sentence": "This laptop belongs to Sarah. It is ______.",
+              "options": ["her", "hers", "she", "herself"],
+              "answer": "hers",
+              "explanation": "Sau It is cần đại từ sở hữu đứng một mình → hers. her phải đi với danh từ (her laptop)."
+            },
+            {
+              "id": "b5-m4",
+              "type": "mcq",
+              "prompt": "MCQ",
+              "sentence": "The employees introduced ______ to the new manager during the meeting.",
+              "options": ["them", "their", "theirs", "themselves"],
+              "answer": "themselves",
+              "explanation": "Chủ ngữ employees và tân ngữ cùng một nhóm người → đại từ phản thân themselves."
+            },
+            {
+              "id": "b5-m5",
+              "type": "mcq",
+              "prompt": "MCQ",
+              "sentence": "The company does not have ______ available positions at the moment.",
+              "options": ["someone", "anyone", "any", "everyone"],
+              "answer": "any",
+              "explanation": "Câu phủ định + danh từ số nhiều positions → any. anyone/someone là đại từ, không đứng trước danh từ."
+            },
+            {
+              "id": "b5-m6",
+              "type": "mcq",
+              "prompt": "MCQ",
+              "sentence": "My colleagues and I usually have lunch together. ______ often eat at the cafeteria.",
+              "options": ["Us", "Our", "We", "Ours"],
+              "answer": "We",
+              "explanation": "Cần đại từ nhân xưng làm chủ ngữ của eat → We."
+            },
+            {
+              "id": "b5-m7",
+              "type": "mcq",
+              "prompt": "MCQ",
+              "sentence": "Everyone ______ to follow the company's safety regulations.",
+              "options": ["need", "needs", "needing", "are need"],
+              "answer": "needs",
+              "explanation": "Everyone là đại từ bất định, đi với động từ số ít → needs."
+            },
+            {
+              "id": "b5-m8",
+              "type": "mcq",
+              "prompt": "MCQ",
+              "sentence": "This is not our meeting room. ______ is on the second floor.",
+              "options": ["Our", "Us", "Ours", "We"],
+              "answer": "Ours",
+              "explanation": "Không có danh từ phía sau, cần đại từ sở hữu đứng một mình → Ours (= our meeting room)."
+            },
+            {
+              "id": "b5-m9",
+              "type": "mcq",
+              "prompt": "MCQ",
+              "sentence": "The receptionist usually ______ phone calls and welcomes visitors.",
+              "options": ["answer", "answers", "answering", "answered"],
+              "answer": "answers",
+              "explanation": "Chủ ngữ receptionist số ít + trạng từ usually → hiện tại đơn: answers (song song với welcomes)."
+            },
+            {
+              "id": "b5-m10",
+              "type": "mcq",
+              "prompt": "MCQ",
+              "sentence": "There is ______ in the office because all employees have gone home.",
+              "options": ["someone", "anyone", "everyone", "no one"],
+              "answer": "no one",
+              "explanation": "Nhân viên đã về hết → văn phòng không còn ai: no one."
+            }
+          ]
+        },
+        {
+          "id": "ex2-indefinite",
+          "title": "Phần 2. Indefinite Pronouns (10 câu)",
+          "instruction": "Word Bank: someone - anyone - everyone - no one - something - anything - everything - nothing - somewhere - anywhere. Chọn từ thích hợp; mỗi từ có thể dùng nhiều lần hoặc không dùng.",
+          "questions": [
+            {
+              "id": "b5-i1",
+              "type": "mcq",
+              "prompt": "Indefinite pronoun",
+              "sentence": "There is __________ waiting for you in the reception area.",
+              "options": [
+                "someone",
+                "anyone",
+                "everyone",
+                "no one",
+                "something",
+                "anything",
+                "everything",
+                "nothing",
+                "somewhere",
+                "anywhere"
+              ],
+              "answer": "someone",
+              "explanation": "Có một người đang đợi ở lễ tân → someone. waiting for you chỉ người, không dùng something."
+            },
+            {
+              "id": "b5-i2",
+              "type": "mcq",
+              "prompt": "Indefinite pronoun",
+              "sentence": "I cannot find my notebook. Has __________ seen it?",
+              "options": [
+                "someone",
+                "anyone",
+                "everyone",
+                "no one",
+                "something",
+                "anything",
+                "everything",
+                "nothing",
+                "somewhere",
+                "anywhere"
+              ],
+              "answer": "anyone",
+              "explanation": "Câu hỏi: Has anyone seen it? = Có ai nhìn thấy không?"
+            },
+            {
+              "id": "b5-i3",
+              "type": "mcq",
+              "prompt": "Indefinite pronoun",
+              "sentence": "__________ knows the answer to this question, so the teacher explains it again.",
+              "options": [
+                "someone",
+                "anyone",
+                "everyone",
+                "no one",
+                "something",
+                "anything",
+                "everything",
+                "nothing",
+                "somewhere",
+                "anywhere"
+              ],
+              "answer": "no one",
+              "explanation": "Giáo viên phải giải thích lại vì không ai biết đáp án → no one."
+            },
+            {
+              "id": "b5-i4",
+              "type": "mcq",
+              "prompt": "Indefinite pronoun",
+              "sentence": "The company needs __________ to manage its new project.",
+              "options": [
+                "someone",
+                "anyone",
+                "everyone",
+                "no one",
+                "something",
+                "anything",
+                "everything",
+                "nothing",
+                "somewhere",
+                "anywhere"
+              ],
+              "answer": "someone",
+              "explanation": "Công ty cần một người để quản lý dự án → someone."
+            },
+            {
+              "id": "b5-i5",
+              "type": "mcq",
+              "prompt": "Indefinite pronoun",
+              "sentence": "Is there __________ I can do to help you?",
+              "options": [
+                "someone",
+                "anyone",
+                "everyone",
+                "no one",
+                "something",
+                "anything",
+                "everything",
+                "nothing",
+                "somewhere",
+                "anywhere"
+              ],
+              "answer": "anything",
+              "explanation": "Câu hỏi về một việc/đồ vật → anything. Is there anything I can do…?"
+            },
+            {
+              "id": "b5-i6",
+              "type": "mcq",
+              "prompt": "Indefinite pronoun",
+              "sentence": "__________ in the office receives a copy of the monthly newsletter.",
+              "options": [
+                "someone",
+                "anyone",
+                "everyone",
+                "no one",
+                "something",
+                "anything",
+                "everything",
+                "nothing",
+                "somewhere",
+                "anywhere"
+              ],
+              "answer": "everyone",
+              "explanation": "Mỗi người trong văn phòng đều nhận bản tin → everyone. Động từ receives số ít."
+            },
+            {
+              "id": "b5-i7",
+              "type": "mcq",
+              "prompt": "Indefinite pronoun",
+              "sentence": "There is __________ wrong with the office printer. It doesn't work properly.",
+              "options": [
+                "someone",
+                "anyone",
+                "everyone",
+                "no one",
+                "something",
+                "anything",
+                "everything",
+                "nothing",
+                "somewhere",
+                "anywhere"
+              ],
+              "answer": "something",
+              "explanation": "Máy in không chạy đúng → có gì đó bị lỗi: something wrong."
+            },
+            {
+              "id": "b5-i8",
+              "type": "mcq",
+              "prompt": "Indefinite pronoun",
+              "sentence": "The meeting room is empty. There is __________ inside.",
+              "options": [
+                "someone",
+                "anyone",
+                "everyone",
+                "no one",
+                "something",
+                "anything",
+                "everything",
+                "nothing",
+                "somewhere",
+                "anywhere"
+              ],
+              "answer": "no one",
+              "explanation": "Phòng họp trống → không có ai bên trong: no one."
+            },
+            {
+              "id": "b5-i9",
+              "type": "mcq",
+              "prompt": "Indefinite pronoun",
+              "sentence": "Would you like __________ to drink before the meeting?",
+              "options": [
+                "someone",
+                "anyone",
+                "everyone",
+                "no one",
+                "something",
+                "anything",
+                "everything",
+                "nothing",
+                "somewhere",
+                "anywhere"
+              ],
+              "answer": "something",
+              "explanation": "Lời mời lịch sự: Would you like something to drink? Dùng something (không phải someone)."
+            },
+            {
+              "id": "b5-i10",
+              "type": "mcq",
+              "prompt": "Indefinite pronoun",
+              "sentence": "__________ wants to attend the training session because it is very useful.",
+              "options": [
+                "someone",
+                "anyone",
+                "everyone",
+                "no one",
+                "something",
+                "anything",
+                "everything",
+                "nothing",
+                "somewhere",
+                "anywhere"
+              ],
+              "answer": "everyone",
+              "explanation": "Buổi training rất hữu ích nên mọi người đều muốn tham dự → everyone + wants (số ít)."
+            }
+          ]
+        },
+        {
+          "id": "ex3-mcq",
+          "title": "Phần 3. Multiple Choice (5 câu)",
+          "instruction": "Chọn đáp án đúng nhất để hoàn thành câu (theo đề BTVN Form, Phần 3).",
+          "questions": [
+            {
+              "id": "b5-p1",
+              "type": "mcq",
+              "prompt": "MCQ",
+              "sentence": "The figures that accompany the financial statement should be _____ to the spending category.",
+              "options": ["relevance", "relevantly", "more relevantly", "relevant"],
+              "answer": "relevant",
+              "explanation": "Sau should be cần tính từ → relevant (liên quan). relevance = danh từ; relevantly = trạng từ."
+            },
+            {
+              "id": "b5-p2",
+              "type": "mcq",
+              "prompt": "MCQ",
+              "sentence": "We would like to discuss this problem honestly and _____ at the next staff meeting.",
+              "options": ["rarely", "tiredly", "openly", "highly"],
+              "answer": "openly",
+              "explanation": "Song song với trạng từ honestly → openly (một cách cởi mở)."
+            },
+            {
+              "id": "b5-p3",
+              "type": "mcq",
+              "prompt": "MCQ",
+              "sentence": "The accountants were unable to produce a full report by the deadline but promised that _____ would give a summary of the important points.",
+              "options": ["their", "themselves", "they", "theirs"],
+              "answer": "they",
+              "explanation": "Sau that cần chủ ngữ của would give → they (the accountants)."
+            },
+            {
+              "id": "b5-p4",
+              "type": "mcq",
+              "prompt": "MCQ",
+              "sentence": "Mr. Hotel had to undergo several medical tests before receiving _____ diagnosis from the physician.",
+              "options": ["he", "him", "himself", "his"],
+              "answer": "his",
+              "explanation": "Trước danh từ diagnosis cần tính từ sở hữu → his diagnosis."
+            },
+            {
+              "id": "b5-p5",
+              "type": "mcq",
+              "prompt": "MCQ",
+              "sentence": "Customers at Blaze Restaurant may use the valet parking service or park the vehicles _____.",
+              "options": ["their", "themselves", "they", "theirs"],
+              "answer": "themselves",
+              "explanation": "Khách tự đỗ xe (không dùng valet) → park the vehicles themselves."
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "buoi-6",

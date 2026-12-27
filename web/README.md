@@ -18,8 +18,10 @@ Mở URL Vite in ra (thường `http://localhost:5173`).
 - Lộ trình **6 tuần · 12 buổi** (`week-01` … `week-06`)
 - Tuần 1 · Buổi 1: Nouns — slide + lý thuyết + 4 exercises
 - Tuần 1 · Buổi 2: Articles & Verbs — slide + Form + 3 quiz
-- Tuần 2 · Buổi 3: Linking verbs, Adj & Adv — slide + lý thuyết (chờ BTVN)
-- Buổi 4–12: chỗ chờ (cập nhật khi có slide/BTVN)
+- Tuần 2 · Buổi 3: Linking verbs, Adj & Adv — slide + Form + quiz
+- Tuần 2 · Buổi 4: Subject-verb agreement — slide + Form + quiz
+- Tuần 3 · Buổi 5: Simple present & pronouns — slide + Form + quiz (Phần 1–3)
+- Buổi 6–12: chỗ chờ (cập nhật khi có slide/BTVN)
 - Part 5 bank + Mini mock có timer
 - Tiến độ / checklist 2 giờ mỗi ngày / nhật ký lỗi sai (`localStorage`)
 
