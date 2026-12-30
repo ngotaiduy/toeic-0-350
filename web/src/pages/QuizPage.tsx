@@ -26,6 +26,7 @@ export function QuizPage() {
         </Link>
       </p>
       <QuizPlayer
+        key={`${lesson.id}-${exercise.id}`}
         weekId={weekId}
         lessonId={lesson.id}
         exerciseId={exercise.id}

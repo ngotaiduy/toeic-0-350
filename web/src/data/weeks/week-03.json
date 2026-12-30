@@ -2,7 +2,7 @@
   "id": "week-03",
   "number": 3,
   "title": "Tuần 3",
-  "summary": "Buổi 5: thì hiện tại đơn + đại từ + BTVN Form 30 điểm · Buổi 6 · chờ slide / BTVN trên lớp.",
+  "summary": "Buổi 5: thì hiện tại đơn + đại từ + BTVN Form 30 điểm · Buổi 6: thì hiện tại tiếp diễn + giới từ + BTVN Form 25 điểm.",
   "lessons": [
     {
       "id": "buoi-5",
@@ -441,23 +441,340 @@
     {
       "id": "buoi-6",
       "number": 6,
-      "title": "Buổi 6",
-      "topic": "Chờ slide / BTVN buổi 6",
-      "status": "upcoming",
+      "title": "Buổi 6: Thì hiện tại tiếp diễn & giới từ",
+      "topic": "BTVN khóa K3 · Present continuous, prepositions, từ vựng nhân sự & tuyển dụng + Listening Part 1 / Reading Part 5",
+      "status": "ready",
+      "slideUrl": "https://drive.google.com/file/d/14cJ1REWSjL0_LXN_n-sUsN5FpB1YnTbe/view",
+      "homeworkUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdMzM9T4anPi3x7jc8EWTd86Uc2PsykXJgUfpjNAyLqCTnVkA/viewform",
+      "homeworkNote": "BTVN Google Form · Tổng 25 điểm · Hạn nộp 13h00 Thứ 4 30/12/2026. Web có đủ 25 câu (Phần 1–3) để ôn và xem giải thích. Vẫn phải nộp Google Form để tính điểm lớp.",
       "goals": [
-        "Hoàn thành buổi trước trước khi học buổi 6",
-        "Sau buổi 6: gửi link slide + Google Form/Doc BTVN để cập nhật lên web"
+        "Chia đúng thì hiện tại tiếp diễn: am/is/are + V-ing, kể cả hòa hợp chủ ngữ",
+        "Chọn giới từ thời gian và nơi chốn: at/in/on, by, during, between, under…",
+        "Nhớ sau giới từ dùng danh từ, đại từ tân ngữ hoặc V-ing",
+        "Nhận từ vựng nhân sự và tuyển dụng; luyện Reading Part 5"
       ],
       "theory": [
         {
-          "title": "Chưa có nội dung",
+          "title": "Nội dung buổi 6 (theo slide)",
           "points": [
-            "Buổi 6 sẽ được thêm ngay khi bạn gửi slide / BTVN.",
-            "Cấu trúc: lý thuyết ngắn + quiz giống buổi 1–2."
+            "Chữa BTVN buổi 5",
+            "Phần 1 — Ngữ pháp: Thì hiện tại tiếp diễn và giới từ",
+            "Phần 2 — Từ vựng: Nhân sự và tuyển dụng",
+            "Phần 3 — Listening Part 1; Reading Part 5",
+            "Slide đầy đủ: Drive link trên trang buổi học"
+          ]
+        },
+        {
+          "title": "Thì hiện tại tiếp diễn (Present Continuous)",
+          "points": [
+            "Diễn tả hành động đang xảy ra lúc nói, việc đang làm dở, hoặc kế hoạch đã sắp xếp trong tương lai gần.",
+            "Khẳng định: S + am/is/are + V-ing. We are learning English. The guests are waiting in the lobby.",
+            "Phủ định: S + am/is/are + not + V-ing. She isn't working today.",
+            "Nghi vấn: Am/Is/Are + S + V-ing? Wh- + am/is/are + S + V-ing? What is she doing now?",
+            "Dấu hiệu: now, right now, at the moment, at present; Look!, Listen!, Keep silent!, Watch out!",
+            "Hòa hợp chủ ngữ: The employees are attending…; One of the employees is giving…; The accounting team is preparing…"
+          ]
+        },
+        {
+          "title": "Quy tắc thêm đuôi -ing",
+          "points": [
+            "Động từ kết thúc bằng 1 chữ e → bỏ e + ing: make → making, write → writing, come → coming.",
+            "Động từ kết thúc bằng 2 chữ e → giữ nguyên + ing: see → seeing.",
+            "Động từ kết thúc bằng ie → đổi ie thành y + ing: lie → lying, tie → tying.",
+            "Động từ một âm tiết kết thúc nguyên âm + phụ âm → gấp đôi phụ âm cuối + ing: run → running, get → getting, plan → planning.",
+            "Kết thúc bằng h, w, x, y thì chỉ thêm ing: know → knowing, say → saying."
+          ]
+        },
+        {
+          "title": "Giới từ: vị trí và loại",
+          "points": [
+            "Giới từ là từ hoặc nhóm từ đứng trước danh từ hoặc đại từ để thể hiện quan hệ với các từ khác trong câu.",
+            "Sau giới từ dùng danh từ / cụm danh từ (at the front desk), đại từ tân ngữ (for him, with them), hoặc V-ing (before leaving).",
+            "Sai: during we were in Tokyo / for he. Đúng: during our stay in Tokyo / for him.",
+            "Các loại: thời gian, địa điểm, xu hướng hành động, tác nhân, cách thức/công cụ, lý do/mục đích, quan hệ, nguồn gốc."
+          ]
+        },
+        {
+          "title": "Giới từ chỉ thời gian",
+          "points": [
+            "AT + giờ / mốc cụ thể: at 9:00 a.m., at noon, at night, at the beginning / at the end.",
+            "IN + tháng, năm, mùa, buổi trong ngày: in December, in 2015, in the morning.",
+            "ON + thứ, ngày, thứ + buổi: on Monday, on June 5, on Monday morning.",
+            "BY = chậm nhất là (by Friday). UNTIL = cho đến khi (until 9 p.m.). DURING = trong suốt sự kiện (during the meeting).",
+            "FOR = trong một khoảng thời gian (for six months). WITHIN = trong vòng (within 24 hours). BEFORE / AFTER = trước / sau."
+          ]
+        },
+        {
+          "title": "Giới từ chỉ nơi chốn",
+          "points": [
+            "IN + không gian lớn hoặc vật chứa: in the office, in Hanoi, in a box, in a drawer.",
+            "ON + bề mặt hoặc tầng: on the desk, on the wall, on the second floor.",
+            "AT + địa điểm / điểm cụ thể: at the office, at the reception desk, at the entrance, at the front desk.",
+            "BETWEEN = giữa hai đối tượng. AMONG = giữa nhiều người/vật. UNDER = ngay bên dưới. BEHIND / IN FRONT OF / NEXT TO.",
+            "Speak on the phone; register for a workshop; restore something to its original condition; hang something on the wall."
+          ]
+        },
+        {
+          "title": "Từ vựng: nhân sự và tuyển dụng",
+          "points": [
+            "Danh từ: applicant (người nộp đơn), candidate (ứng viên), qualification (bằng cấp, trình độ), reference (thư / người giới thiệu), personnel (nhân sự, toàn bộ nhân viên).",
+            "Động từ: apply (nộp đơn, ứng tuyển), recruit (tuyển dụng), evaluate (đánh giá), promote (thăng chức), resign (từ chức, xin nghỉ việc).",
+            "Tính từ: eligible (đủ điều kiện), competent (có năng lực), temporary (tạm thời, thời vụ), ambitious (tham vọng), qualified (đủ tiêu chuẩn)."
           ]
         }
       ],
-      "exercises": []
+      "exercises": [
+        {
+          "id": "ex1-mcq",
+          "title": "Phần 1. Multiple Choice (10 câu)",
+          "instruction": "Chọn đáp án đúng nhất để hoàn thành câu (theo đề BTVN Form, Phần 1).",
+          "questions": [
+            {
+              "id": "b6-m1",
+              "type": "mcq",
+              "prompt": "MCQ",
+              "sentence": "The employees ______ a training session in the meeting room right now.",
+              "options": ["attends", "are attending", "is attending", "attending"],
+              "answer": "are attending",
+              "explanation": "Right now → thì hiện tại tiếp diễn. Chủ ngữ employees số nhiều → are attending."
+            },
+            {
+              "id": "b6-m2",
+              "type": "mcq",
+              "prompt": "MCQ",
+              "sentence": "Neither the manager nor the assistants ______ available at the moment.",
+              "options": ["is", "be", "are", "am"],
+              "answer": "are",
+              "explanation": "Neither…nor: động từ hòa hợp với chủ ngữ đứng gần nhất (assistants, số nhiều) → are. At the moment củng cố ngữ cảnh hiện tại."
+            },
+            {
+              "id": "b6-m3",
+              "type": "mcq",
+              "prompt": "MCQ",
+              "sentence": "The marketing director is speaking ______ the conference room.",
+              "options": ["in", "on", "at", "to"],
+              "answer": "in",
+              "explanation": "Conference room là không gian bên trong → in the conference room."
+            },
+            {
+              "id": "b6-m4",
+              "type": "mcq",
+              "prompt": "MCQ",
+              "sentence": "Each of the applicants ______ a confirmation email from the HR department.",
+              "options": ["receive", "are receiving", "receives", "receiving"],
+              "answer": "receives",
+              "explanation": "Each of + danh từ số nhiều đi với động từ số ít. Câu mang tính quy trình thường xuyên → receives."
+            },
+            {
+              "id": "b6-m5",
+              "type": "mcq",
+              "prompt": "MCQ",
+              "sentence": "The accounting team ______ the monthly financial report at the moment.",
+              "options": ["prepare", "is preparing", "are prepare", "preparing"],
+              "answer": "is preparing",
+              "explanation": "At the moment → hiện tại tiếp diễn. Team ở đây được xem như một đơn vị → is preparing."
+            },
+            {
+              "id": "b6-m6",
+              "type": "mcq",
+              "prompt": "MCQ",
+              "sentence": "The company usually holds its annual meeting ______ December.",
+              "options": ["at", "on", "in", "by"],
+              "answer": "in",
+              "explanation": "Tháng dùng giới từ in → in December. Usually cũng cho thấy đây là thói quen, thì hiện tại đơn."
+            },
+            {
+              "id": "b6-m7",
+              "type": "mcq",
+              "prompt": "MCQ",
+              "sentence": "Look! Several customers ______ outside the reception area.",
+              "options": ["waits", "is waiting", "are waiting", "waiting"],
+              "answer": "are waiting",
+              "explanation": "Look! là dấu hiệu hiện tại tiếp diễn. Several customers số nhiều → are waiting."
+            },
+            {
+              "id": "b6-m8",
+              "type": "mcq",
+              "prompt": "MCQ",
+              "sentence": "The new printer is located ______ the second floor, next to the IT department.",
+              "options": ["at", "in", "on", "to"],
+              "answer": "on",
+              "explanation": "Tầng của tòa nhà dùng on → on the second floor."
+            },
+            {
+              "id": "b6-m9",
+              "type": "mcq",
+              "prompt": "MCQ",
+              "sentence": "One of the employees ______ a presentation to the board members right now.",
+              "options": ["are giving", "is giving", "give", "giving"],
+              "answer": "is giving",
+              "explanation": "One of + danh từ số nhiều → động từ số ít. Right now → is giving."
+            },
+            {
+              "id": "b6-m10",
+              "type": "mcq",
+              "prompt": "MCQ",
+              "sentence": "The number of job applicants ______ increasing this month.",
+              "options": ["are", "is", "be", "have"],
+              "answer": "is",
+              "explanation": "The number of + danh từ số nhiều đi với động từ số ít → is increasing. (A number of mới dùng động từ số nhiều.)"
+            }
+          ]
+        },
+        {
+          "id": "ex2-prepositions",
+          "title": "Phần 2. Prepositions (10 câu)",
+          "instruction": "Điền giới từ thích hợp. Viết thường, chỉ nhập giới từ. Word bank: at / in / on / by / during / between / behind / under / next to / in front of / until / for.",
+          "questions": [
+            {
+              "id": "b6-p1",
+              "type": "fillBlank",
+              "prompt": "Preposition",
+              "hint": "word bank",
+              "sentence": "The company was established __________ 2015.",
+              "answer": "in",
+              "explanation": "Năm dùng in → in 2015."
+            },
+            {
+              "id": "b6-p2",
+              "type": "fillBlank",
+              "prompt": "Preposition",
+              "hint": "word bank",
+              "sentence": "The HR department is located __________ the finance department and the marketing department.",
+              "answer": "between",
+              "explanation": "Giữa hai đối tượng (finance và marketing) → between A and B."
+            },
+            {
+              "id": "b6-p3",
+              "type": "fillBlank",
+              "prompt": "Preposition",
+              "hint": "word bank",
+              "sentence": "All employees must arrive __________ 9:00 a.m. for the orientation session.",
+              "answer": "at",
+              "accept": ["by"],
+              "explanation": "Giờ cụ thể thường dùng at → at 9:00 a.m. By 9:00 cũng đúng nếu hiểu là hạn chót chậm nhất 9 giờ."
+            },
+            {
+              "id": "b6-p4",
+              "type": "fillBlank",
+              "prompt": "Preposition",
+              "hint": "word bank",
+              "sentence": "The manager is currently speaking __________ the phone.",
+              "answer": "on",
+              "explanation": "Cụm cố định speak / talk on the phone."
+            },
+            {
+              "id": "b6-p5",
+              "type": "fillBlank",
+              "prompt": "Preposition",
+              "hint": "word bank",
+              "sentence": "Several applicants are waiting __________ the reception desk.",
+              "answer": "at",
+              "explanation": "Điểm cụ thể trong một địa điểm → at the reception desk."
+            },
+            {
+              "id": "b6-p6",
+              "type": "fillBlank",
+              "prompt": "Preposition",
+              "hint": "word bank",
+              "sentence": "The training session will take place __________ Monday morning.",
+              "answer": "on",
+              "explanation": "Thứ + buổi trong ngày dùng on → on Monday morning."
+            },
+            {
+              "id": "b6-p7",
+              "type": "fillBlank",
+              "prompt": "Preposition",
+              "hint": "word bank",
+              "sentence": "The employees are not allowed to leave __________ the meeting.",
+              "answer": "during",
+              "explanation": "Trong suốt một sự kiện → during the meeting."
+            },
+            {
+              "id": "b6-p8",
+              "type": "fillBlank",
+              "prompt": "Preposition",
+              "hint": "word bank",
+              "sentence": "The printer is __________ the desk, so you cannot see it easily.",
+              "answer": "under",
+              "accept": ["behind"],
+              "explanation": "Không nhìn thấy dễ dàng vì máy nằm ngay bên dưới bàn → under the desk. Behind cũng hợp nếu máy bị che phía sau bàn."
+            },
+            {
+              "id": "b6-p9",
+              "type": "fillBlank",
+              "prompt": "Preposition",
+              "hint": "word bank",
+              "sentence": "The company is planning to hire more employees __________ the next six months.",
+              "answer": "in",
+              "accept": ["during"],
+              "explanation": "Cụm phổ biến in the next six months. During the next six months cũng diễn tả khoảng thời gian đó."
+            },
+            {
+              "id": "b6-p10",
+              "type": "fillBlank",
+              "prompt": "Preposition",
+              "hint": "word bank",
+              "sentence": "The security guard is standing __________ the main entrance.",
+              "answer": "at",
+              "accept": ["in front of"],
+              "explanation": "Điểm cụ thể → at the main entrance. In front of the main entrance cũng đúng nếu nhấn vị trí phía trước lối vào."
+            }
+          ]
+        },
+        {
+          "id": "ex3-mcq",
+          "title": "Phần 3. Multiple Choice (5 câu)",
+          "instruction": "Chọn đáp án đúng nhất để hoàn thành câu (theo đề BTVN Form, Phần 3).",
+          "questions": [
+            {
+              "id": "b6-r1",
+              "type": "mcq",
+              "prompt": "MCQ",
+              "sentence": "The sales director will give a brief talk _____ the keynote speaker is introduced.",
+              "options": ["before", "opposite", "about", "between"],
+              "answer": "before",
+              "explanation": "Sau chỗ trống là một mệnh đề (the keynote speaker is introduced) → before = trước khi."
+            },
+            {
+              "id": "b6-r2",
+              "type": "mcq",
+              "prompt": "MCQ",
+              "sentence": "The experts at Prime Carpentry can handle any piece of wooden furniture, restoring it _____ its original condition.",
+              "options": ["to", "by", "at", "with"],
+              "answer": "to",
+              "explanation": "Cụm restore something to + trạng thái → restoring it to its original condition."
+            },
+            {
+              "id": "b6-r3",
+              "type": "mcq",
+              "prompt": "MCQ",
+              "sentence": "Mr. Brandt asked for the banner to be hung _____ the exterior wall of the building.",
+              "options": ["up", "next", "on", "with"],
+              "answer": "on",
+              "explanation": "Treo trên bề mặt tường → hung on the exterior wall. Next cần next to; hung up không đi với the exterior wall theo cách này."
+            },
+            {
+              "id": "b6-r4",
+              "type": "mcq",
+              "prompt": "MCQ",
+              "sentence": "The welcome activity is an opportunity to improve communication _____ volunteers before the project begins.",
+              "options": ["among", "like", "above", "under"],
+              "answer": "among",
+              "explanation": "Giao tiếp giữa nhiều người (volunteers) → among volunteers."
+            },
+            {
+              "id": "b6-r5",
+              "type": "mcq",
+              "prompt": "MCQ",
+              "sentence": "Pet owners are encouraged to register ______ the workshop on pet training and health offered by the community center.",
+              "options": ["of", "from", "in", "for"],
+              "answer": "for",
+              "explanation": "Cụm register for + sự kiện / khóa học → register for the workshop."
+            }
+          ]
+        }
+      ]
     }
   ]
 }

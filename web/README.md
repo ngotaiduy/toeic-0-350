@@ -21,7 +21,8 @@ Mở URL Vite in ra (thường `http://localhost:5173`).
 - Tuần 2 · Buổi 3: Linking verbs, Adj & Adv — slide + Form + quiz
 - Tuần 2 · Buổi 4: Subject-verb agreement — slide + Form + quiz
 - Tuần 3 · Buổi 5: Simple present & pronouns — slide + Form + quiz (Phần 1–3)
-- Buổi 6–12: chỗ chờ (cập nhật khi có slide/BTVN)
+- Tuần 3 · Buổi 6: Present continuous & prepositions — slide + Form + quiz 25 câu
+- Buổi 7–12: chỗ chờ (cập nhật khi có slide/BTVN)
 - Part 5 bank + Mini mock có timer
 - Tiến độ / checklist 2 giờ mỗi ngày / nhật ký lỗi sai (`localStorage`)
 
